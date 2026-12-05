@@ -1,0 +1,852 @@
+{
+ "generated": 1796472928,
+ "seconds": 693,
+ "trials": 6,
+ "steps": 6,
+ "seed": 37,
+ "threshold_sigma": 4.0,
+ "families": [
+  {
+   "signal": "large disc",
+   "detect": 0.0392,
+   "eye": 0.0649,
+   "by": [
+    "tone"
+   ],
+   "eye_at_detect": 1.14,
+   "blind": false
+  },
+  {
+   "signal": "landscape",
+   "detect": 0.0422,
+   "eye": 0.0931,
+   "by": [
+    "tone"
+   ],
+   "eye_at_detect": 1.15,
+   "blind": false
+  },
+  {
+   "signal": "word 'BABEL'",
+   "detect": 0.034,
+   "eye": 0.1241,
+   "by": [
+    "tone"
+   ],
+   "eye_at_detect": 1.18,
+   "blind": false
+  },
+  {
+   "signal": "horizon line (2px)",
+   "detect": 0.0649,
+   "eye": 0.2738,
+   "by": [
+    "lines"
+   ],
+   "eye_at_detect": 1.15,
+   "blind": false
+  },
+  {
+   "signal": "small square (24px)",
+   "detect": 0.1075,
+   "eye": 0.2207,
+   "by": [
+    "blob",
+    "spot",
+    "marks"
+   ],
+   "eye_at_detect": 1.15,
+   "blind": false
+  },
+  {
+   "signal": "thin arc (3px)",
+   "detect": 0.2054,
+   "eye": 0.4532,
+   "by": [
+    "marks"
+   ],
+   "eye_at_detect": 1.21,
+   "blind": false
+  },
+  {
+   "signal": "pen stroke (2px)",
+   "detect": 0.2738,
+   "eye": 0.5233,
+   "by": [
+    "marks"
+   ],
+   "eye_at_detect": 1.15,
+   "blind": false
+  },
+  {
+   "signal": "face-like spots",
+   "detect": 0.0698,
+   "eye": 0.2207,
+   "by": [
+    "marks",
+    "contrast"
+   ],
+   "eye_at_detect": 1.39,
+   "blind": false
+  },
+  {
+   "signal": "few-colour patch (64px)",
+   "detect": 0.0866,
+   "eye": null,
+   "by": [
+    "colours"
+   ],
+   "eye_at_detect": 1.15,
+   "blind": false
+  },
+  {
+   "signal": "grey patch (64px)",
+   "detect": 0.0698,
+   "eye": 0.2054,
+   "by": [
+    "colours"
+   ],
+   "eye_at_detect": 1.15,
+   "blind": false
+  },
+  {
+   "signal": "diagonal line (2px, 30\u00b0)",
+   "detect": 0.1334,
+   "eye": 0.4532,
+   "by": [
+    "angled"
+   ],
+   "eye_at_detect": 1.27,
+   "blind": false
+  },
+  {
+   "signal": "tiled static",
+   "detect": 0.1075,
+   "eye": null,
+   "by": [
+    "repetition"
+   ],
+   "eye_at_detect": 1.04,
+   "blind": false
+  },
+  {
+   "signal": "mirror-symmetric static",
+   "detect": 0.1334,
+   "eye": null,
+   "by": [
+    "symmetry"
+   ],
+   "eye_at_detect": 1.04,
+   "blind": false
+  },
+  {
+   "signal": "small dot (8px)",
+   "detect": 0.2371,
+   "eye": 0.5623,
+   "by": [
+    "marks"
+   ],
+   "eye_at_detect": 1.15,
+   "blind": false
+  },
+  {
+   "signal": "outline box (1px)",
+   "detect": 0.3652,
+   "eye": 1.0,
+   "by": [
+    "lines"
+   ],
+   "eye_at_detect": 1.37,
+   "blind": false
+  },
+  {
+   "signal": "rings (2px)",
+   "detect": 0.2207,
+   "eye": 0.5623,
+   "by": [
+    "spectrum"
+   ],
+   "eye_at_detect": 1.38,
+   "blind": false
+  },
+  {
+   "signal": "small text (18px)",
+   "detect": 0.3924,
+   "eye": 0.5623,
+   "by": [
+    "curves",
+    "spot",
+    "blob"
+   ],
+   "eye_at_detect": 1.21,
+   "blind": false
+  },
+  {
+   "signal": "soft colour blob",
+   "detect": 0.0562,
+   "eye": 0.1,
+   "by": [
+    "colours"
+   ],
+   "eye_at_detect": 1.15,
+   "blind": false
+  },
+  {
+   "signal": "brightness gradient",
+   "detect": 0.0365,
+   "eye": 0.1241,
+   "by": [
+    "tone",
+    "colours"
+   ],
+   "eye_at_detect": 1.15,
+   "blind": false
+  },
+  {
+   "signal": "stripes (8px period)",
+   "detect": 0.034,
+   "eye": 0.1433,
+   "by": [
+    "tone"
+   ],
+   "eye_at_detect": 1.15,
+   "blind": false
+  },
+  {
+   "signal": "one-channel patch (64px)",
+   "detect": 0.0698,
+   "eye": 0.2548,
+   "by": [
+    "spot"
+   ],
+   "eye_at_detect": 1.15,
+   "blind": false
+  },
+  {
+   "signal": "coarse-level patch (96px)",
+   "detect": 0.1433,
+   "eye": null,
+   "by": [
+    "colours",
+    "tone"
+   ],
+   "eye_at_detect": 1.15,
+   "blind": false
+  },
+  {
+   "signal": "2px checker patch (96px)",
+   "detect": 0.0422,
+   "eye": 0.1778,
+   "by": [
+    "contrast",
+    "marks"
+   ],
+   "eye_at_detect": 1.15,
+   "blind": false
+  }
+ ],
+ "explored": 40,
+ "checked": [
+  100037000,
+  100037001,
+  100037002,
+  100037003,
+  100037004,
+  100037005,
+  100037006,
+  100037007,
+  100037008,
+  100037009,
+  100037010,
+  100037011,
+  100037012,
+  100037013,
+  100037014,
+  100037015,
+  100037016,
+  100037017,
+  100037018,
+  100037019,
+  100037020,
+  100037021,
+  100037022,
+  100037023,
+  100037024,
+  100037025,
+  100037026,
+  100037027,
+  100037028,
+  100037029,
+  100037030,
+  100037031,
+  100037032,
+  100037033,
+  100037034,
+  100037035,
+  100037036,
+  100037037,
+  100037038,
+  100037039,
+  100035030,
+  100034030
+ ],
+ "misses": [
+  {
+   "signal": "polyline 8px w4 grey static at (138,331)",
+   "detect": 0.9306,
+   "eye": 0.6494,
+   "by": [
+    "contrast",
+    "flat"
+   ],
+   "eye_at_detect": 1.91,
+   "blind": true,
+   "id": 100035030
+  },
+  {
+   "signal": "line 32px w3 grey static at (207,236)",
+   "detect": null,
+   "eye": 0.3652,
+   "by": [],
+   "eye_at_detect": null,
+   "blind": true,
+   "id": 100034030
+  }
+ ],
+ "load": {
+  "variants": 31,
+  "first": {
+   "marks": 22,
+   "angled": 1,
+   "colours": 3,
+   "contrast": 2,
+   "spot": 1,
+   "curves": 1,
+   "flat": 1
+  },
+  "only": {
+   "marks": 21,
+   "colours": 2,
+   "curves": 1,
+   "flat": 1
+  }
+ },
+ "closest": [
+  {
+   "signal": "ellipse 64px w3 solid rgb(255, 204, 85) at (510,320)",
+   "detect": 0.0562,
+   "eye": 0.075,
+   "by": [
+    "colours",
+    "spot"
+   ],
+   "eye_at_detect": 1.15,
+   "blind": false,
+   "id": 100037020,
+   "margin": 1.33
+  },
+  {
+   "signal": "line 128px w3 solid rgb(136, 255, 0) at (144,170)",
+   "detect": 0.1911,
+   "eye": 0.2738,
+   "by": [
+    "angled",
+    "marks"
+   ],
+   "eye_at_detect": 1.28,
+   "blind": false,
+   "id": 100037003,
+   "margin": 1.43
+  },
+  {
+   "signal": "polyline 128px w4 solid rgb(221, 170, 119) at (287,132)",
+   "detect": 0.2054,
+   "eye": 0.3398,
+   "by": [
+    "marks"
+   ],
+   "eye_at_detect": 1.39,
+   "blind": false,
+   "id": 100037023,
+   "margin": 1.65
+  },
+  {
+   "signal": "outline 8px w2 solid rgb(85, 0, 204) at (473,24)",
+   "detect": 0.6043,
+   "eye": 1.0,
+   "by": [
+    "marks"
+   ],
+   "eye_at_detect": 1.21,
+   "blind": false,
+   "id": 100037030,
+   "margin": 1.65
+  },
+  {
+   "signal": "box 16px w2 pale static at (50,199)",
+   "detect": 0.1433,
+   "eye": 0.2548,
+   "by": [
+    "marks",
+    "contrast"
+   ],
+   "eye_at_detect": 1.16,
+   "blind": false,
+   "id": 100037018,
+   "margin": 1.78
+  }
+ ],
+ "summary": {
+  "families": 23,
+  "blind": 0,
+  "never_detected": 0
+ },
+ "fixed": [
+  {
+   "signal": "polyline 32px w3 grey static at (291,321)",
+   "detect": 0.9306,
+   "eye": 0.7499,
+   "by": [
+    "flat",
+    "contrast",
+    "colours"
+   ],
+   "eye_at_detect": 2.19,
+   "blind": true,
+   "id": 100035029,
+   "fixed": 1796359421
+  },
+  {
+   "signal": "arc 8px w4 grey static at (504,221)",
+   "detect": 0.866,
+   "eye": 0.7499,
+   "by": [
+    "contrast"
+   ],
+   "eye_at_detect": 2.74,
+   "blind": true,
+   "id": 100033034,
+   "fixed": 1796265611
+  },
+  {
+   "signal": "text 'LIBRARY' 12px grey static at (472,291)",
+   "detect": null,
+   "eye": 1.0,
+   "by": [],
+   "eye_at_detect": null,
+   "blind": true,
+   "id": 100028035,
+   "fixed": 1795698041
+  },
+  {
+   "signal": "text 'MAP' 16px grey static at (43,277)",
+   "detect": null,
+   "eye": 1.0,
+   "by": [],
+   "eye_at_detect": null,
+   "blind": true,
+   "id": 100025010,
+   "fixed": 1795439334
+  },
+  {
+   "signal": "outline 64px w2 grey static at (41,207)",
+   "detect": 0.4217,
+   "eye": 0.3652,
+   "by": [
+    "marks"
+   ],
+   "eye_at_detect": 2.06,
+   "blind": true,
+   "id": 100023000,
+   "fixed": 1795414404
+  },
+  {
+   "signal": "outline 8px w2 rgb(17, 136, 119) at (42,104)",
+   "detect": 0.8058,
+   "eye": 0.7499,
+   "by": [
+    "flat"
+   ],
+   "eye_at_detect": 1.97,
+   "blind": true,
+   "id": 100023,
+   "fixed": 1794114526
+  },
+  {
+   "signal": "ellipse 8px w2 rgb(102, 119, 85) at (341,22)",
+   "detect": 0.6043,
+   "eye": 0.5233,
+   "by": [
+    "strokes",
+    "contrast"
+   ],
+   "eye_at_detect": 2.34,
+   "blind": true,
+   "id": 100020,
+   "fixed": 1794114526
+  },
+  {
+   "signal": "ellipse 8px w1 rgb(119, 68, 153) at (89,70)",
+   "detect": 0.6494,
+   "eye": 0.6043,
+   "by": [
+    "strokes",
+    "contrast"
+   ],
+   "eye_at_detect": 2.99,
+   "blind": true,
+   "id": 100009,
+   "fixed": 1794114526
+  }
+ ],
+ "history": [
+  {
+   "generated": 1794112526,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 3,
+   "fixed": 0
+  },
+  {
+   "generated": 1794114526,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 3
+  },
+  {
+   "generated": 1794225084,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1794262629,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1794264304,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1794310345,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1794395881,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1794483377,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1794568442,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1794652936,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1794741116,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1794829464,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1794917483,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1794950720,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1794951432,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1794954468,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1794972395,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1795003239,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1795089650,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1795175998,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1795260354,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1795347825,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 1,
+   "fixed": 0
+  },
+  {
+   "generated": 1795412065,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 1,
+   "fixed": 0
+  },
+  {
+   "generated": 1795414404,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 1,
+   "fixed": 1
+  },
+  {
+   "generated": 1795439334,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 1
+  },
+  {
+   "generated": 1795528961,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1795612472,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 1,
+   "fixed": 0
+  },
+  {
+   "generated": 1795698041,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 1
+  },
+  {
+   "generated": 1795783395,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1795867721,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1795954632,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 0,
+   "fixed": 0
+  },
+  {
+   "generated": 1796047466,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 1,
+   "fixed": 0
+  },
+  {
+   "generated": 1796160554,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 2,
+   "fixed": 0
+  },
+  {
+   "generated": 1796265611,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 3,
+   "fixed": 1
+  },
+  {
+   "generated": 1796359421,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 2,
+   "fixed": 1
+  },
+  {
+   "generated": 1796472928,
+   "families": 23,
+   "blind": 0,
+   "never_detected": 0,
+   "explored": 40,
+   "misses": 2,
+   "fixed": 0
+  }
+ ],
+ "load_total": {
+  "variants": 464,
+  "first": {
+   "marks": 359,
+   "spot": 17,
+   "tone": 9,
+   "contrast": 23,
+   "colours": 16,
+   "flat": 30,
+   "angled": 2,
+   "blob": 3,
+   "lines": 3,
+   "curves": 2
+  },
+  "only": {
+   "marks": 320,
+   "colours": 8,
+   "flat": 14,
+   "lines": 2,
+   "contrast": 2,
+   "tone": 2,
+   "curves": 1
+  }
+ }
+}
