@@ -1,0 +1,229 @@
+{
+ "calibration": "calibration.json",
+ "scanned_through": 823641,
+ "snapshots": [
+  1162538,
+  1542788
+ ],
+ "in_sample": [
+  528912,
+  778932
+ ],
+ "frames": 200000,
+ "status": "ok",
+ "tests": {
+  "shape": {
+   "n": 200000,
+   "distinct_per_100k": 66154,
+   "stepped_tail": false,
+   "over_3": 251,
+   "expected_3": 270.0,
+   "p_3": 0.88297,
+   "over_4": 3,
+   "expected_4": 6.3,
+   "p_4": 0.951387
+  },
+  "blob": {
+   "n": 200000,
+   "distinct_per_100k": 66368,
+   "stepped_tail": false,
+   "over_3": 241,
+   "expected_3": 270.0,
+   "p_3": 0.96547,
+   "over_4": 3,
+   "expected_4": 6.3,
+   "p_4": 0.951387
+  },
+  "lines": {
+   "n": 200000,
+   "distinct_per_100k": 64066,
+   "stepped_tail": false,
+   "over_3": 279,
+   "expected_3": 270.0,
+   "p_3": 0.299459,
+   "over_4": 3,
+   "expected_4": 6.3,
+   "p_4": 0.951387
+  },
+  "texture": {
+   "n": 200000,
+   "distinct_per_100k": 62490,
+   "stepped_tail": false,
+   "over_3": 272,
+   "expected_3": 270.0,
+   "p_3": 0.459147,
+   "over_4": 5,
+   "expected_4": 6.3,
+   "p_4": 0.757198
+  },
+  "palette": {
+   "n": 200000,
+   "distinct_per_100k": 67479,
+   "stepped_tail": false,
+   "over_3": 301,
+   "expected_3": 270.0,
+   "p_3": 0.033327,
+   "over_4": 8,
+   "expected_4": 6.3,
+   "p_4": 0.303176
+  },
+  "tone": {
+   "n": 200000,
+   "distinct_per_100k": 58492,
+   "stepped_tail": false,
+   "over_3": 238,
+   "expected_3": 270.0,
+   "p_3": 0.977685,
+   "over_4": 7,
+   "expected_4": 6.3,
+   "p_4": 0.447224
+  },
+  "contrast": {
+   "n": 200000,
+   "distinct_per_100k": 13956,
+   "stepped_tail": false,
+   "over_3": 241,
+   "expected_3": 270.0,
+   "p_3": 0.96547,
+   "over_4": 8,
+   "expected_4": 6.3,
+   "p_4": 0.303176
+  },
+  "angled": {
+   "n": 200000,
+   "distinct_per_100k": 59109,
+   "stepped_tail": false,
+   "over_3": 296,
+   "expected_3": 270.0,
+   "p_3": 0.061826,
+   "over_4": 7,
+   "expected_4": 6.3,
+   "p_4": 0.447224
+  },
+  "repetition": {
+   "n": 200000,
+   "distinct_per_100k": 56242,
+   "stepped_tail": false,
+   "over_3": 230,
+   "expected_3": 270.0,
+   "p_3": 0.994115,
+   "over_4": 4,
+   "expected_4": 6.3,
+   "p_4": 0.876224
+  },
+  "symmetry": {
+   "n": 200000,
+   "distinct_per_100k": 64045,
+   "stepped_tail": false,
+   "over_3": 262,
+   "expected_3": 270.0,
+   "p_3": 0.694486,
+   "over_4": 5,
+   "expected_4": 6.3,
+   "p_4": 0.757198
+  },
+  "spot": {
+   "n": 200000,
+   "distinct_per_100k": 60554,
+   "stepped_tail": false,
+   "over_3": 215,
+   "expected_3": 270.0,
+   "p_3": 0.999761,
+   "over_4": 2,
+   "expected_4": 6.3,
+   "p_4": 0.986986
+  },
+  "curves": {
+   "n": 200000,
+   "distinct_per_100k": 65429,
+   "stepped_tail": false,
+   "over_3": 253,
+   "expected_3": 270.0,
+   "p_3": 0.856642,
+   "over_4": 2,
+   "expected_4": 6.3,
+   "p_4": 0.986986
+  },
+  "flat": {
+   "n": 200000,
+   "distinct_per_100k": 3474,
+   "stepped_tail": false,
+   "over_3": 324,
+   "expected_3": 270.0,
+   "p_3": 0.000769,
+   "over_4": 8,
+   "expected_4": 6.3,
+   "p_4": 0.303176
+  },
+  "colours": {
+   "n": 200000,
+   "distinct_per_100k": 396,
+   "stepped_tail": true,
+   "over_3": 218,
+   "expected_3": 270.0,
+   "p_3": 0.99951,
+   "over_4": 4,
+   "expected_4": 6.3,
+   "p_4": 0.876224
+  },
+  "spectrum": {
+   "n": 200000,
+   "distinct_per_100k": 23088,
+   "stepped_tail": false,
+   "over_3": 271,
+   "expected_3": 270.0,
+   "p_3": 0.483327,
+   "over_4": 2,
+   "expected_4": 6.3,
+   "p_4": 0.986986
+  },
+  "face": {
+   "n": 200000,
+   "distinct_per_100k": 61644,
+   "stepped_tail": false,
+   "over_3": 317,
+   "expected_3": 270.0,
+   "p_3": 0.002845,
+   "over_4": 2,
+   "expected_4": 6.3,
+   "p_4": 0.986986
+  },
+  "marks": {
+   "n": 200000,
+   "distinct_per_100k": 74398,
+   "stepped_tail": false,
+   "over_3": 286,
+   "expected_3": 270.0,
+   "p_3": 0.172128,
+   "over_4": 8,
+   "expected_4": 6.3,
+   "p_4": 0.303176
+  },
+  "looks": {
+   "n": 200000,
+   "distinct_per_100k": 26340,
+   "stepped_tail": false,
+   "over_3": 286,
+   "expected_3": 270.0,
+   "p_3": 0.172128,
+   "over_4": 5,
+   "expected_4": 6.3,
+   "p_4": 0.757198
+  },
+  "combined": {
+   "n": 200000,
+   "over_3": 265,
+   "expected_3": 270.0,
+   "p_3": 0.6272,
+   "over_4": 4,
+   "expected_4": 6.3,
+   "p_4": 0.876224
+  }
+ },
+ "headline": {
+  "over_4": 85,
+  "expected_4": 114.0,
+  "p_4": 0.998008
+ },
+ "flagged": []
+}
