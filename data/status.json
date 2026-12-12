@@ -1,0 +1,24 @@
+{
+ "updated_at": 1797109970,
+ "healthy": true,
+ "last_scan_finished_at": 1797109962,
+ "halted": null,
+ "frames_total": 1883033,
+ "finds_total": 884,
+ "best": {
+  "location": "480917045316081",
+  "sigma": 5.34
+ },
+ "last_24h": {
+  "frames": 55990,
+  "finds": 24,
+  "scanning_share": 0.992,
+  "fetch_errors": {
+   "HTTP 500": 1
+  },
+  "rejected_frames": 0,
+  "unconfirmed_finds": 0,
+  "fingerprint_mean": 14.09
+ },
+ "calibration": "1dac1efa74c8"
+}

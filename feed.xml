@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/</id>
+  <title>Surfing Babel: finds</title>
+  <subtitle>Frames from the Babel Image Archive that scored as more than static.</subtitle>
+  <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/"/>
+  <link rel="self" href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/feed.xml"/>
+  <updated>2026-12-12T21:07:02Z</updated>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#3411948482934342</id>
+    <title>anomaly · 4.6σ · location 3411948482934342</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#3411948482934342"/>
+    <updated>2026-12-12T21:07:02Z</updated>
+    <summary>Statistically unusual static, not a picture: a run of near-identical neighbouring pixels (a flat patch or a single-colour stroke) around the top, roughly 64 px across (4.6σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=3411948482934342</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#8723106181318607</id>
+    <title>anomaly · 4.9σ · location 8723106181318607</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#8723106181318607"/>
+    <updated>2026-12-12T18:45:54Z</updated>
+    <summary>Statistically unusual static, not a picture: a run of near-identical neighbouring pixels (a flat patch or a single-colour stroke) around the top, roughly 48 px across (4.9σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=8723106181318607</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#5893092335226918</id>
+    <title>anomaly · 4.7σ · location 5893092335226918</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#5893092335226918"/>
+    <updated>2026-12-12T15:57:39Z</updated>
+    <summary>Statistically unusual static, not a picture: more large-scale variation than static, like a photo's soft shading; nothing local (4.7σ). Nothing local: no shapes, lines or patterns stand out. Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=5893092335226918</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#4682836400600041</id>
+    <title>anomaly · 4.5σ · location 4682836400600041</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#4682836400600041"/>
+    <updated>2026-12-12T09:32:00Z</updated>
+    <summary>Statistically unusual static, not a picture: a brighter spot around the top-right, roughly 104 px across (4.5σ). Also a soft, round patch around the top-right, roughly 32 px across (3.8σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=4682836400600041</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6435616018358</id>
+    <title>anomaly · 4.9σ · location 6435616018358</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6435616018358"/>
+    <updated>2026-12-11T23:15:19Z</updated>
+    <summary>Statistically unusual static, not a picture: slightly fewer mid green values (96–111) than static produces (4.9σ). Nothing local: no shapes, lines or patterns stand out. Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=6435616018358</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#1336521354795097</id>
+    <title>anomaly · 4.7σ · location 1336521354795097</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#1336521354795097"/>
+    <updated>2026-12-11T14:19:01Z</updated>
+    <summary>Statistically unusual static, not a picture: a small mark about 8 px across whose colour hardly changes, around the left side (4.7σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=1336521354795097</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#3906429944110074</id>
+    <title>anomaly · 4.6σ · location 3906429944110074</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#3906429944110074"/>
+    <updated>2026-12-11T11:52:55Z</updated>
+    <summary>Statistically unusual static, not a picture: a vision model sees this frame as unlike static, most like letters (4.6σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=3906429944110074</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#975910349444016</id>
+    <title>anomaly · 4.5σ · location 975910349444016</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#975910349444016"/>
+    <updated>2026-12-11T10:08:35Z</updated>
+    <summary>Statistically unusual static, not a picture: more large-scale variation than static, like a photo's soft shading; nothing local (4.5σ). Nothing local: no shapes, lines or patterns stand out. Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=975910349444016</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#1239686758734678</id>
+    <title>anomaly · 4.9σ · location 1239686758734678</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#1239686758734678"/>
+    <updated>2026-12-11T05:26:52Z</updated>
+    <summary>Statistically unusual static, not a picture: a vision model sees this frame as unlike static, most like rings or a logo (4.9σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=1239686758734678</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#5931630463189355</id>
+    <title>anomaly · 4.9σ · location 5931630463189355</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#5931630463189355"/>
+    <updated>2026-12-10T23:55:44Z</updated>
+    <summary>Statistically unusual static, not a picture: a run of near-identical neighbouring pixels (a flat patch or a single-colour stroke) around the top-right, roughly 64 px across (4.9σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=5931630463189355</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6316600081859073</id>
+    <title>anomaly · 5.1σ · location 6316600081859073</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6316600081859073"/>
+    <updated>2026-12-10T21:23:28Z</updated>
+    <summary>Statistically unusual static, not a picture: a thin stroke whose colour hardly changes along it, at least 16 px long, around the top-right (5.1σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=6316600081859073</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#4349330630457477</id>
+    <title>anomaly · 4.5σ · location 4349330630457477</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#4349330630457477"/>
+    <updated>2026-12-10T16:06:34Z</updated>
+    <summary>Statistically unusual static, not a picture: a brighter horizontal band near y ≈ 126 px (4.5σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=4349330630457477</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#5510178884518209</id>
+    <title>anomaly · 4.5σ · location 5510178884518209</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#5510178884518209"/>
+    <updated>2026-12-10T08:49:12Z</updated>
+    <summary>Statistically unusual static, not a picture: a run of near-identical neighbouring pixels (a flat patch or a single-colour stroke) around the bottom, roughly 32 px across (4.5σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=5510178884518209</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#5054870548663635</id>
+    <title>anomaly · 4.4σ · location 5054870548663635</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#5054870548663635"/>
+    <updated>2026-12-10T08:25:23Z</updated>
+    <summary>Statistically unusual static, not a picture: a brighter vertical band near x ≈ 530 px (4.4σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=5054870548663635</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6022085360869068</id>
+    <title>anomaly · 4.6σ · location 6022085360869068</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6022085360869068"/>
+    <updated>2026-12-10T00:32:31Z</updated>
+    <summary>Statistically unusual static, not a picture: a patch around the top that is noisier than static (4.6σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=6022085360869068</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#346743397410496</id>
+    <title>anomaly · 4.5σ · location 346743397410496</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#346743397410496"/>
+    <updated>2026-12-09T05:58:46Z</updated>
+    <summary>Statistically unusual static, not a picture: a vision model sees this frame as unlike static, most like letters or text (4.5σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=346743397410496</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#273819955574564</id>
+    <title>anomaly · 4.8σ · location 273819955574564</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#273819955574564"/>
+    <updated>2026-12-08T03:05:06Z</updated>
+    <summary>Statistically unusual static, not a picture: a vision model sees this frame as unlike static, most like letters or a logo (4.8σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=273819955574564</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#3630351673024328</id>
+    <title>anomaly · 4.9σ · location 3630351673024328</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#3630351673024328"/>
+    <updated>2026-12-07T17:02:39Z</updated>
+    <summary>Statistically unusual static, not a picture: a vision model sees this frame as unlike static (4.9σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=3630351673024328</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#1661803275755169</id>
+    <title>anomaly · 4.6σ · location 1661803275755169</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#1661803275755169"/>
+    <updated>2026-12-07T15:54:32Z</updated>
+    <summary>Statistically unusual static, not a picture: a brighter region around the top-right, roughly 112 px across (4.6σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=1661803275755169</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#8783089800901404</id>
+    <title>anomaly · 4.5σ · location 8783089800901404</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#8783089800901404"/>
+    <updated>2026-12-07T07:39:22Z</updated>
+    <summary>Statistically unusual static, not a picture: a patch around the centre that is flatter (less varied) than static (4.5σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=8783089800901404</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#7719857648568314</id>
+    <title>anomaly · 4.6σ · location 7719857648568314</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#7719857648568314"/>
+    <updated>2026-12-07T03:16:41Z</updated>
+    <summary>Statistically unusual static, not a picture: a patch around the top that is flatter (less varied) than static (4.6σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=7719857648568314</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6858186483175352</id>
+    <title>anomaly · 4.5σ · location 6858186483175352</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6858186483175352"/>
+    <updated>2026-12-05T22:13:08Z</updated>
+    <summary>Statistically unusual static, not a picture: a soft, round patch around the left side, roughly 32 px across (4.5σ). Also a redder spot around the left side, roughly 72 px across (4.3σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=6858186483175352</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#4124594113946942</id>
+    <title>anomaly · 4.8σ · location 4124594113946942</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#4124594113946942"/>
+    <updated>2026-12-05T21:35:37Z</updated>
+    <summary>Statistically unusual static, not a picture: a vision model sees this frame as unlike static, most like a bright patch or a shape (4.8σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=4124594113946942</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#50565660105888</id>
+    <title>anomaly · 4.5σ · location 50565660105888</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#50565660105888"/>
+    <updated>2026-12-05T07:26:09Z</updated>
+    <summary>Statistically unusual static, not a picture: the red-blue channels move together (r = +0.010; static gives ≈ 0) (4.5σ). Nothing local: no shapes, lines or patterns stand out. Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=50565660105888</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#50565660105818</id>
+    <title>anomaly · 4.6σ · location 50565660105818</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#50565660105818"/>
+    <updated>2026-12-05T07:24:14Z</updated>
+    <summary>Statistically unusual static, not a picture: a vision model sees this frame as unlike static (4.6σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=50565660105818</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6666613071687135</id>
+    <title>anomaly · 4.5σ · location 6666613071687135</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6666613071687135"/>
+    <updated>2026-12-04T21:16:21Z</updated>
+    <summary>Statistically unusual static, not a picture: a patch around the bottom that is noisier than static (4.5σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=6666613071687135</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#3766430142224467</id>
+    <title>anomaly · 4.9σ · location 3766430142224467</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#3766430142224467"/>
+    <updated>2026-12-04T20:33:43Z</updated>
+    <summary>Statistically unusual static, not a picture: part of the frame repeats at an offset of (226, 2) px (4.9σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=3766430142224467</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#2075684594228340</id>
+    <title>anomaly · 4.5σ · location 2075684594228340</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#2075684594228340"/>
+    <updated>2026-12-04T19:45:58Z</updated>
+    <summary>Statistically unusual static, not a picture: a face-like arrangement, two spots above a third, about 30 px across, around the bottom-right (4.5σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=2075684594228340</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#7758018886759435</id>
+    <title>anomaly · 4.6σ · location 7758018886759435</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#7758018886759435"/>
+    <updated>2026-12-03T21:11:50Z</updated>
+    <summary>Statistically unusual static, not a picture: a bluer region around the top, roughly 96 px across (4.6σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=7758018886759435</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#4864554335512060</id>
+    <title>anomaly · 4.7σ · location 4864554335512060</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#4864554335512060"/>
+    <updated>2026-12-02T21:54:16Z</updated>
+    <summary>Statistically unusual static, not a picture: a vision model sees this frame as unlike static, most like a word or letters (4.7σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=4864554335512060</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#1706865124203896</id>
+    <title>anomaly · 4.6σ · location 1706865124203896</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#1706865124203896"/>
+    <updated>2026-12-02T05:15:42Z</updated>
+    <summary>Statistically unusual static, not a picture: a faint line or curve around the top, roughly 48 px across (4.6σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=1706865124203896</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#579185256823176</id>
+    <title>anomaly · 4.5σ · location 579185256823176</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#579185256823176"/>
+    <updated>2026-12-01T20:59:58Z</updated>
+    <summary>Statistically unusual static, not a picture: slightly more light green values (192–207) than static produces (4.5σ). Nothing local: no shapes, lines or patterns stand out. Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=579185256823176</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#580780698193181</id>
+    <title>anomaly · 5.1σ · location 580780698193181</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#580780698193181"/>
+    <updated>2026-12-01T09:04:31Z</updated>
+    <summary>Statistically unusual static, not a picture: a hint of mirror symmetry about a horizontal line at y ≈ 279 px (5.1σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=580780698193181</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#5354661527412368</id>
+    <title>anomaly · 4.7σ · location 5354661527412368</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#5354661527412368"/>
+    <updated>2026-12-01T05:06:22Z</updated>
+    <summary>Statistically unusual static, not a picture: slightly more very dark blue values (0–15) than static produces (4.7σ). Nothing local: no shapes, lines or patterns stand out. Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=5354661527412368</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#4174603886842421</id>
+    <title>anomaly · 4.5σ · location 4174603886842421</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#4174603886842421"/>
+    <updated>2026-12-01T01:39:48Z</updated>
+    <summary>Statistically unusual static, not a picture: a run of near-identical neighbouring pixels (a flat patch or a single-colour stroke) around the bottom, roughly 64 px across (4.5σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=4174603886842421</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#8016205187101263</id>
+    <title>anomaly · 4.6σ · location 8016205187101263</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#8016205187101263"/>
+    <updated>2026-12-01T00:17:57Z</updated>
+    <summary>Statistically unusual static, not a picture: the red-green channels move in opposition (r = -0.011; static gives ≈ 0) (4.6σ). Nothing local: no shapes, lines or patterns stand out. Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=8016205187101263</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6983641513616672</id>
+    <title>anomaly · 4.6σ · location 6983641513616672</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6983641513616672"/>
+    <updated>2026-11-30T23:40:20Z</updated>
+    <summary>Statistically unusual static, not a picture: a run of near-identical neighbouring pixels (a flat patch or a single-colour stroke) around the bottom-left, roughly 80 px across (4.6σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=6983641513616672</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6983641513616342</id>
+    <title>anomaly · 4.8σ · location 6983641513616342</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6983641513616342"/>
+    <updated>2026-11-30T23:32:05Z</updated>
+    <summary>Statistically unusual static, not a picture: a face-like arrangement, two spots above a third, about 60 px across, around the bottom (4.8σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=6983641513616342</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#7219522110824418</id>
+    <title>anomaly · 4.5σ · location 7219522110824418</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#7219522110824418"/>
+    <updated>2026-11-27T14:21:27Z</updated>
+    <summary>Statistically unusual static, not a picture: a brighter horizontal band near y ≈ 362 px (4.5σ). Also an area drawn with fewer colours than static allows around the bottom, roughly 72 px across (3.0σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=7219522110824418</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#4842090278051636</id>
+    <title>anomaly · 5.0σ · location 4842090278051636</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#4842090278051636"/>
+    <updated>2026-11-27T09:05:50Z</updated>
+    <summary>Statistically unusual static, not a picture: slightly fewer light green values (192–207) than static produces (5.0σ). Also a face-like arrangement, two spots above a third, about 30 px across, around the top-left (3.2σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=4842090278051636</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#8703394608049112</id>
+    <title>anomaly · 4.5σ · location 8703394608049112</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#8703394608049112"/>
+    <updated>2026-11-27T06:06:06Z</updated>
+    <summary>Statistically unusual static, not a picture: a run of near-identical neighbouring pixels (a flat patch or a single-colour stroke) around the left side, roughly 32 px across (4.5σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=8703394608049112</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#1199691956750267</id>
+    <title>anomaly · 5.0σ · location 1199691956750267</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#1199691956750267"/>
+    <updated>2026-11-26T16:55:44Z</updated>
+    <summary>Statistically unusual static, not a picture: a thin stroke whose colour hardly changes along it, at least 16 px long, around the top-left (5.0σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=1199691956750267</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#5991088815834159</id>
+    <title>anomaly · 4.5σ · location 5991088815834159</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#5991088815834159"/>
+    <updated>2026-11-26T00:51:12Z</updated>
+    <summary>Statistically unusual static, not a picture: a small mark about 6 px across whose colour hardly changes, around the bottom-left (4.5σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=5991088815834159</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6106270579536194</id>
+    <title>anomaly · 4.8σ · location 6106270579536194</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#6106270579536194"/>
+    <updated>2026-11-25T14:56:53Z</updated>
+    <summary>Statistically unusual static, not a picture: slightly fewer lightish blue values (160–175) than static produces (4.8σ). Nothing local: no shapes, lines or patterns stand out. Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=6106270579536194</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#5469828462459164</id>
+    <title>anomaly · 4.5σ · location 5469828462459164</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#5469828462459164"/>
+    <updated>2026-11-25T06:21:07Z</updated>
+    <summary>Statistically unusual static, not a picture: a small mark about 6 px across whose colour hardly changes, around the top (4.5σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=5469828462459164</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#8979370468930183</id>
+    <title>anomaly · 4.5σ · location 8979370468930183</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#8979370468930183"/>
+    <updated>2026-11-24T23:19:31Z</updated>
+    <summary>Statistically unusual static, not a picture: a run of near-identical neighbouring pixels (a flat patch or a single-colour stroke) around the top-right, roughly 80 px across (4.5σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=8979370468930183</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#4256623870634648</id>
+    <title>anomaly · 4.9σ · location 4256623870634648</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#4256623870634648"/>
+    <updated>2026-11-24T18:57:36Z</updated>
+    <summary>Statistically unusual static, not a picture: a vision model sees this frame as unlike static (4.9σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=4256623870634648</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#8152920463351448</id>
+    <title>anomaly · 4.6σ · location 8152920463351448</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#8152920463351448"/>
+    <updated>2026-11-24T14:51:40Z</updated>
+    <summary>Statistically unusual static, not a picture: a redder spot around the bottom-left, roughly 112 px across (4.6σ). Also a soft, round patch around the top, roughly 64 px across (3.4σ). Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=8152920463351448</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#2663889586425384</id>
+    <title>anomaly · 4.5σ · location 2663889586425384</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#2663889586425384"/>
+    <updated>2026-11-24T14:20:16Z</updated>
+    <summary>Statistically unusual static, not a picture: slightly fewer mid green values (112–127) than static produces (4.5σ). Nothing local: no shapes, lines or patterns stand out. Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=2663889586425384</summary>
+  </entry>
+  <entry>
+    <id>https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#208152740914000</id>
+    <title>anomaly · 4.7σ · location 208152740914000</title>
+    <link href="https://ow-hill.github.io/Surfing-Babel_Claude-Code-Test/#208152740914000"/>
+    <updated>2026-11-24T10:56:46Z</updated>
+    <summary>Statistically unusual static, not a picture: the red-green channels move in opposition (r = -0.011; static gives ≈ 0) (4.7σ). Nothing local: no shapes, lines or patterns stand out. Full image: https://babelia.libraryofbabel.info/babelia.cgi?location=208152740914000</summary>
+  </entry>
+</feed>

@@ -1,0 +1,336 @@
+[
+ {
+  "day": "2026-11-18",
+  "runs": 39,
+  "frames": 44875,
+  "finds": 27,
+  "errors": 26,
+  "seconds": 70582.2,
+  "error_kinds": {
+   "HTTP 500": 23,
+   "HTTP 525": 1,
+   "cut off mid-download": 2
+  },
+  "latency_s_x_frames": 420567.1,
+  "in_flight_x_seconds": 438403.7
+ },
+ {
+  "day": "2026-11-19",
+  "runs": 46,
+  "frames": 52180,
+  "finds": 20,
+  "errors": 94,
+  "seconds": 82452.3,
+  "error_kinds": {
+   "HTTP 500": 40,
+   "HTTP 525": 4,
+   "HTTP 522": 50
+  },
+  "latency_s_x_frames": 417363.9,
+  "in_flight_x_seconds": 434602.2
+ },
+ {
+  "day": "2026-11-20",
+  "runs": 47,
+  "frames": 53096,
+  "finds": 22,
+  "errors": 89,
+  "seconds": 85096.6,
+  "error_kinds": {
+   "cut off mid-download": 2,
+   "HTTP 522": 33,
+   "HTTP 500": 45,
+   "HTTP 525": 4,
+   "HTTP 502": 5
+  },
+  "latency_s_x_frames": 454143.9,
+  "in_flight_x_seconds": 479370.7
+ },
+ {
+  "day": "2026-11-21",
+  "runs": 47,
+  "frames": 53817,
+  "finds": 28,
+  "errors": 38,
+  "seconds": 85053.9,
+  "error_kinds": {
+   "HTTP 500": 38
+  },
+  "latency_s_x_frames": 561754.8,
+  "in_flight_x_seconds": 570476.5
+ },
+ {
+  "day": "2026-11-22",
+  "runs": 48,
+  "frames": 56019,
+  "finds": 30,
+  "errors": 71,
+  "seconds": 86877.1,
+  "error_kinds": {
+   "HTTP 500": 68,
+   "HTTP 525": 3
+  },
+  "latency_s_x_frames": 497370.9,
+  "in_flight_x_seconds": 508717.0
+ },
+ {
+  "day": "2026-11-23",
+  "runs": 47,
+  "frames": 53428,
+  "finds": 30,
+  "errors": 78,
+  "seconds": 85253.2,
+  "error_kinds": {
+   "HTTP 500": 75,
+   "HTTP 525": 3
+  },
+  "latency_s_x_frames": 524413.7,
+  "in_flight_x_seconds": 544049.5
+ },
+ {
+  "day": "2026-11-24",
+  "runs": 47,
+  "frames": 54471,
+  "finds": 19,
+  "errors": 56,
+  "seconds": 85275.0,
+  "error_kinds": {
+   "HTTP 500": 51,
+   "cut off mid-download": 4,
+   "HTTP 525": 1
+  },
+  "latency_s_x_frames": 496761.6,
+  "in_flight_x_seconds": 520838.9
+ },
+ {
+  "day": "2026-11-25",
+  "runs": 48,
+  "frames": 55544,
+  "finds": 34,
+  "errors": 56,
+  "seconds": 86861.3,
+  "error_kinds": {
+   "cut off mid-download": 1,
+   "HTTP 500": 55
+  },
+  "latency_s_x_frames": 501421.1,
+  "in_flight_x_seconds": 513830.0
+ },
+ {
+  "day": "2026-11-26",
+  "runs": 47,
+  "frames": 54133,
+  "finds": 23,
+  "errors": 2,
+  "seconds": 85050.0,
+  "error_kinds": {
+   "HTTP 500": 2
+  },
+  "latency_s_x_frames": 510754.5,
+  "in_flight_x_seconds": 521784.4
+ },
+ {
+  "day": "2026-11-27",
+  "runs": 47,
+  "frames": 53412,
+  "finds": 18,
+  "errors": 132,
+  "seconds": 85078.4,
+  "error_kinds": {
+   "HTTP 500": 132
+  },
+  "latency_s_x_frames": 530708.1,
+  "in_flight_x_seconds": 544780.1
+ },
+ {
+  "day": "2026-11-28",
+  "runs": 48,
+  "frames": 54857,
+  "finds": 23,
+  "errors": 58,
+  "seconds": 86915.9,
+  "error_kinds": {
+   "HTTP 500": 58
+  },
+  "latency_s_x_frames": 505655.2,
+  "in_flight_x_seconds": 514382.5
+ },
+ {
+  "day": "2026-11-29",
+  "runs": 47,
+  "frames": 55976,
+  "finds": 18,
+  "errors": 0,
+  "seconds": 85026.9,
+  "error_kinds": {},
+  "latency_s_x_frames": 451069.4,
+  "in_flight_x_seconds": 456106.6
+ },
+ {
+  "day": "2026-11-30",
+  "runs": 48,
+  "frames": 55628,
+  "finds": 19,
+  "errors": 10,
+  "seconds": 86842.6,
+  "error_kinds": {
+   "HTTP 500": 10
+  },
+  "latency_s_x_frames": 528602.6,
+  "in_flight_x_seconds": 535064.1
+ },
+ {
+  "day": "2026-12-01",
+  "runs": 47,
+  "frames": 52711,
+  "finds": 24,
+  "errors": 2,
+  "seconds": 85144.8,
+  "error_kinds": {
+   "HTTP 500": 2
+  },
+  "latency_s_x_frames": 554065.3,
+  "in_flight_x_seconds": 566540.2
+ },
+ {
+  "day": "2026-12-02",
+  "runs": 47,
+  "frames": 54166,
+  "finds": 21,
+  "errors": 26,
+  "seconds": 85072.7,
+  "error_kinds": {
+   "HTTP 500": 26
+  },
+  "latency_s_x_frames": 516564.7,
+  "in_flight_x_seconds": 529709.0
+ },
+ {
+  "day": "2026-12-03",
+  "runs": 48,
+  "frames": 55728,
+  "finds": 27,
+  "errors": 0,
+  "seconds": 86839.8,
+  "error_kinds": {},
+  "latency_s_x_frames": 543011.0,
+  "in_flight_x_seconds": 553673.9
+ },
+ {
+  "day": "2026-12-04",
+  "runs": 47,
+  "frames": 53707,
+  "finds": 32,
+  "errors": 0,
+  "seconds": 85060.1,
+  "error_kinds": {},
+  "latency_s_x_frames": 567702.2,
+  "in_flight_x_seconds": 575244.6
+ },
+ {
+  "day": "2026-12-05",
+  "runs": 47,
+  "frames": 53011,
+  "finds": 29,
+  "errors": 11,
+  "seconds": 85037.8,
+  "error_kinds": {
+   "HTTP 500": 11
+  },
+  "latency_s_x_frames": 522602.7,
+  "in_flight_x_seconds": 528834.1
+ },
+ {
+  "day": "2026-12-06",
+  "runs": 47,
+  "frames": 52897,
+  "finds": 20,
+  "errors": 14,
+  "seconds": 85455.8,
+  "error_kinds": {
+   "HTTP 500": 14
+  },
+  "latency_s_x_frames": 498435.0,
+  "in_flight_x_seconds": 523946.6
+ },
+ {
+  "day": "2026-12-07",
+  "runs": 48,
+  "frames": 53315,
+  "finds": 31,
+  "errors": 15,
+  "seconds": 87269.5,
+  "error_kinds": {
+   "HTTP 500": 15
+  },
+  "latency_s_x_frames": 616760.3,
+  "in_flight_x_seconds": 636918.5
+ },
+ {
+  "day": "2026-12-08",
+  "runs": 47,
+  "frames": 54403,
+  "finds": 23,
+  "errors": 59,
+  "seconds": 85078.7,
+  "error_kinds": {
+   "HTTP 500": 30,
+   "HTTP 522": 29
+  },
+  "latency_s_x_frames": 454753.4,
+  "in_flight_x_seconds": 469175.8
+ },
+ {
+  "day": "2026-12-09",
+  "runs": 47,
+  "frames": 54356,
+  "finds": 25,
+  "errors": 29,
+  "seconds": 85347.7,
+  "error_kinds": {
+   "HTTP 500": 29
+  },
+  "latency_s_x_frames": 482425.3,
+  "in_flight_x_seconds": 503646.3
+ },
+ {
+  "day": "2026-12-10",
+  "runs": 48,
+  "frames": 55277,
+  "finds": 32,
+  "errors": 83,
+  "seconds": 86910.4,
+  "error_kinds": {
+   "HTTP 500": 83
+  },
+  "latency_s_x_frames": 469157.7,
+  "in_flight_x_seconds": 491074.6
+ },
+ {
+  "day": "2026-12-11",
+  "runs": 47,
+  "frames": 53667,
+  "finds": 23,
+  "errors": 52,
+  "seconds": 85232.4,
+  "error_kinds": {
+   "HTTP 500": 10,
+   "HTTP 522": 42
+  },
+  "latency_s_x_frames": 488384.4,
+  "in_flight_x_seconds": 506899.8
+ },
+ {
+  "day": "2026-12-12",
+  "runs": 42,
+  "frames": 49116,
+  "finds": 22,
+  "errors": 1,
+  "seconds": 76361.0,
+  "error_kinds": {
+   "HTTP 500": 1
+  },
+  "latency_s_x_frames": 412647.7,
+  "in_flight_x_seconds": 429598.5
+ }
+]
