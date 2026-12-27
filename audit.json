@@ -1,0 +1,232 @@
+{
+ "calibration": "calibration.json",
+ "scanned_through": 823641,
+ "snapshots": [
+  1162538,
+  1542788,
+  1935206,
+  2283703,
+  2630934
+ ],
+ "in_sample": [
+  528912,
+  778932
+ ],
+ "frames": 500000,
+ "status": "ok",
+ "tests": {
+  "shape": {
+   "n": 500000,
+   "distinct_per_100k": 42137,
+   "stepped_tail": false,
+   "over_3": 654,
+   "expected_3": 674.9,
+   "p_3": 0.794912,
+   "over_4": 6,
+   "expected_4": 15.8,
+   "p_4": 0.998445
+  },
+  "blob": {
+   "n": 500000,
+   "distinct_per_100k": 42554,
+   "stepped_tail": false,
+   "over_3": 615,
+   "expected_3": 674.9,
+   "p_3": 0.990772,
+   "over_4": 9,
+   "expected_4": 15.8,
+   "p_4": 0.975959
+  },
+  "lines": {
+   "n": 500000,
+   "distinct_per_100k": 39963,
+   "stepped_tail": false,
+   "over_3": 708,
+   "expected_3": 674.9,
+   "p_3": 0.105754,
+   "over_4": 4,
+   "expected_4": 15.8,
+   "p_4": 0.999893
+  },
+  "texture": {
+   "n": 500000,
+   "distinct_per_100k": 38418,
+   "stepped_tail": false,
+   "over_3": 704,
+   "expected_3": 674.9,
+   "p_3": 0.136162,
+   "over_4": 13,
+   "expected_4": 15.8,
+   "p_4": 0.795784
+  },
+  "palette": {
+   "n": 500000,
+   "distinct_per_100k": 43460,
+   "stepped_tail": false,
+   "over_3": 741,
+   "expected_3": 674.9,
+   "p_3": 0.006384,
+   "over_4": 23,
+   "expected_4": 15.8,
+   "p_4": 0.053303
+  },
+  "tone": {
+   "n": 500000,
+   "distinct_per_100k": 45403,
+   "stepped_tail": false,
+   "over_3": 602,
+   "expected_3": 674.9,
+   "p_3": 0.997976,
+   "over_4": 13,
+   "expected_4": 15.8,
+   "p_4": 0.795784
+  },
+  "contrast": {
+   "n": 500000,
+   "distinct_per_100k": 12098,
+   "stepped_tail": false,
+   "over_3": 637,
+   "expected_3": 674.9,
+   "p_3": 0.931608,
+   "over_4": 18,
+   "expected_4": 15.8,
+   "p_4": 0.32539
+  },
+  "angled": {
+   "n": 500000,
+   "distinct_per_100k": 35227,
+   "stepped_tail": false,
+   "over_3": 730,
+   "expected_3": 674.9,
+   "p_3": 0.018822,
+   "over_4": 13,
+   "expected_4": 15.8,
+   "p_4": 0.795784
+  },
+  "repetition": {
+   "n": 500000,
+   "distinct_per_100k": 37915,
+   "stepped_tail": false,
+   "over_3": 566,
+   "expected_3": 674.9,
+   "p_3": 0.999992,
+   "over_4": 9,
+   "expected_4": 15.8,
+   "p_4": 0.975959
+  },
+  "symmetry": {
+   "n": 500000,
+   "distinct_per_100k": 40104,
+   "stepped_tail": false,
+   "over_3": 619,
+   "expected_3": 674.9,
+   "p_3": 0.986014,
+   "over_4": 10,
+   "expected_4": 15.8,
+   "p_4": 0.95307
+  },
+  "spot": {
+   "n": 500000,
+   "distinct_per_100k": 36503,
+   "stepped_tail": false,
+   "over_3": 616,
+   "expected_3": 674.9,
+   "p_3": 0.989739,
+   "over_4": 5,
+   "expected_4": 15.8,
+   "p_4": 0.999546
+  },
+  "curves": {
+   "n": 500000,
+   "distinct_per_100k": 41567,
+   "stepped_tail": false,
+   "over_3": 610,
+   "expected_3": 674.9,
+   "p_3": 0.994693,
+   "over_4": 3,
+   "expected_4": 15.8,
+   "p_4": 0.999981
+  },
+  "flat": {
+   "n": 500000,
+   "distinct_per_100k": 1685,
+   "stepped_tail": false,
+   "over_3": 813,
+   "expected_3": 674.9,
+   "p_3": 0.0,
+   "over_4": 26,
+   "expected_4": 15.8,
+   "p_4": 0.011675
+  },
+  "colours": {
+   "n": 500000,
+   "distinct_per_100k": 184,
+   "stepped_tail": true,
+   "over_3": 541,
+   "expected_3": 674.9,
+   "p_3": 1.0,
+   "over_4": 11,
+   "expected_4": 15.8,
+   "p_4": 0.916824
+  },
+  "spectrum": {
+   "n": 500000,
+   "distinct_per_100k": 19171,
+   "stepped_tail": false,
+   "over_3": 690,
+   "expected_3": 674.9,
+   "p_3": 0.286211,
+   "over_4": 14,
+   "expected_4": 15.8,
+   "p_4": 0.711905
+  },
+  "face": {
+   "n": 500000,
+   "distinct_per_100k": 37605,
+   "stepped_tail": false,
+   "over_3": 756,
+   "expected_3": 674.9,
+   "p_3": 0.001152,
+   "over_4": 13,
+   "expected_4": 15.8,
+   "p_4": 0.795784
+  },
+  "marks": {
+   "n": 500000,
+   "distinct_per_100k": 52412,
+   "stepped_tail": false,
+   "over_3": 681,
+   "expected_3": 674.9,
+   "p_3": 0.413021,
+   "over_4": 21,
+   "expected_4": 15.8,
+   "p_4": 0.122829
+  },
+  "looks": {
+   "n": 500000,
+   "distinct_per_100k": 12786,
+   "stepped_tail": false,
+   "over_3": 737,
+   "expected_3": 674.9,
+   "p_3": 0.009621,
+   "over_4": 24,
+   "expected_4": 15.8,
+   "p_4": 0.033268
+  },
+  "combined": {
+   "n": 500000,
+   "over_3": 700,
+   "expected_3": 674.9,
+   "p_3": 0.172141,
+   "over_4": 14,
+   "expected_4": 15.8,
+   "p_4": 0.711905
+  }
+ },
+ "headline": {
+  "over_4": 234,
+  "expected_4": 285.0,
+  "p_4": 0.999149
+ },
+ "flagged": []
+}
