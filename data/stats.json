@@ -1,0 +1,8193 @@
+{
+ "scanned": 2925548,
+ "errors": 2483,
+ "hist_edges": [
+  -2,
+  -1,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  8,
+  12,
+  16,
+  40
+ ],
+ "hist": [
+  0,
+  0,
+  586,
+  190871,
+  1792834,
+  874605,
+  65284,
+  1353,
+  15,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "runs": [
+  {
+   "started_at": 1798792751.7150714,
+   "start_location": "2214571485104682",
+   "scanned": 992,
+   "finds": 0,
+   "errors": 1,
+   "workers": 7,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 992,
+   "max_sigma": 3.897,
+   "error_kinds": {
+    "HTTP 500": 1
+   },
+   "finished_at": 1798794567.388626,
+   "end_location": "2214571485105675",
+   "frames_per_hour": 1967,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 14.84,
+    "changes": 23,
+    "pauses": 0,
+    "latency_median_s": 9.58,
+    "latency_p90_s": 16.39,
+    "by_level": {
+     "5": [
+      8,
+      7.09
+     ],
+     "6": [
+      60,
+      9.76
+     ],
+     "7": [
+      220,
+      9.34
+     ],
+     "8": [
+      574,
+      9.6
+     ]
+    },
+    "in_flight": 6.36,
+    "history": [
+     [
+      -0.0,
+      7
+     ],
+     [
+      0.2,
+      8
+     ],
+     [
+      1.3,
+      7
+     ],
+     [
+      1.9,
+      6
+     ],
+     [
+      3.0,
+      7
+     ],
+     [
+      3.2,
+      8
+     ],
+     [
+      5.4,
+      7
+     ],
+     [
+      6.6,
+      8
+     ],
+     [
+      8.3,
+      7
+     ],
+     [
+      9.0,
+      8
+     ],
+     [
+      10.8,
+      7
+     ],
+     [
+      11.5,
+      8
+     ],
+     [
+      13.8,
+      7
+     ],
+     [
+      14.1,
+      8
+     ],
+     [
+      18.0,
+      7
+     ],
+     [
+      19.5,
+      8
+     ],
+     [
+      22.1,
+      7
+     ],
+     [
+      22.8,
+      6
+     ],
+     [
+      24.2,
+      5
+     ],
+     [
+      24.5,
+      6
+     ],
+     [
+      24.8,
+      7
+     ],
+     [
+      26.8,
+      6
+     ],
+     [
+      27.2,
+      7
+     ],
+     [
+      27.9,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.1
+  },
+  {
+   "started_at": 1798794577.541452,
+   "start_location": "3757728003993936",
+   "scanned": 1058,
+   "finds": 1,
+   "errors": 1,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1058,
+   "max_sigma": 4.042,
+   "error_kinds": {
+    "HTTP 500": 1
+   },
+   "finished_at": 1798796445.0739481,
+   "end_location": "3757728003994995",
+   "frames_per_hour": 2039,
+   "concurrency": {
+    "final": 7,
+    "max_used": 8,
+    "baseline_latency_s": 11.6,
+    "changes": 3,
+    "pauses": 0,
+    "latency_median_s": 12.22,
+    "latency_p90_s": 17.38,
+    "by_level": {
+     "7": [
+      8,
+      11.33
+     ],
+     "8": [
+      1031,
+      12.24
+     ]
+    },
+    "in_flight": 7.65,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      22.8,
+      7
+     ],
+     [
+      23.1,
+      8
+     ],
+     [
+      30.1,
+      7
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.13
+  },
+  {
+   "started_at": 1798796480.9062119,
+   "start_location": "7487139498935335",
+   "scanned": 936,
+   "finds": 0,
+   "errors": 2,
+   "workers": 7,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 936,
+   "max_sigma": 3.701,
+   "error_kinds": {
+    "HTTP 500": 2
+   },
+   "finished_at": 1798798291.5883243,
+   "end_location": "7487139498936273",
+   "frames_per_hour": 1861,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 12.02,
+    "changes": 7,
+    "pauses": 0,
+    "latency_median_s": 13.19,
+    "latency_p90_s": 19.97,
+    "by_level": {
+     "6": [
+      8,
+      9.78
+     ],
+     "7": [
+      40,
+      13.08
+     ],
+     "8": [
+      845,
+      13.25
+     ]
+    },
+    "in_flight": 7.83,
+    "history": [
+     [
+      -0.0,
+      7
+     ],
+     [
+      0.3,
+      8
+     ],
+     [
+      5.5,
+      7
+     ],
+     [
+      6.9,
+      8
+     ],
+     [
+      27.0,
+      7
+     ],
+     [
+      28.5,
+      6
+     ],
+     [
+      28.9,
+      7
+     ],
+     [
+      29.3,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.12
+  },
+  {
+   "started_at": 1798798303.5124083,
+   "start_location": "7327742760451414",
+   "scanned": 902,
+   "finds": 1,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 902,
+   "max_sigma": 4.196,
+   "finished_at": 1798800117.0669765,
+   "end_location": "7327742760452316",
+   "frames_per_hour": 1791,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 15.05,
+    "changes": 2,
+    "pauses": 0,
+    "latency_median_s": 14.1,
+    "latency_p90_s": 21.67,
+    "by_level": {
+     "7": [
+      8,
+      14.64
+     ],
+     "8": [
+      882,
+      14.09
+     ]
+    },
+    "in_flight": 7.93,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      19.8,
+      7
+     ],
+     [
+      20.6,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.14
+  },
+  {
+   "started_at": 1798800129.1028335,
+   "start_location": "480462221609377",
+   "scanned": 599,
+   "finds": 0,
+   "errors": 2,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 599,
+   "max_sigma": 3.744,
+   "error_kinds": {
+    "HTTP 500": 2
+   },
+   "finished_at": 1798801952.9600081,
+   "end_location": "480462221609978",
+   "frames_per_hour": 1182,
+   "concurrency": {
+    "final": 5,
+    "max_used": 8,
+    "baseline_latency_s": 19.31,
+    "changes": 11,
+    "pauses": 0,
+    "latency_median_s": 16.39,
+    "latency_p90_s": 34.01,
+    "by_level": {
+     "4": [
+      48,
+      24.9
+     ],
+     "5": [
+      12,
+      31.13
+     ],
+     "7": [
+      24,
+      16.67
+     ],
+     "8": [
+      460,
+      15.45
+     ]
+    },
+    "in_flight": 6.81,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      1.8,
+      7
+     ],
+     [
+      2.5,
+      8
+     ],
+     [
+      6.0,
+      7
+     ],
+     [
+      6.5,
+      8
+     ],
+     [
+      20.0,
+      7
+     ],
+     [
+      21.4,
+      6
+     ],
+     [
+      21.9,
+      5
+     ],
+     [
+      23.5,
+      4
+     ],
+     [
+      27.0,
+      5
+     ],
+     [
+      27.3,
+      4
+     ],
+     [
+      29.8,
+      5
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.12
+  },
+  {
+   "started_at": 1798801964.3628252,
+   "start_location": "1752613539279960",
+   "scanned": 590,
+   "finds": 0,
+   "errors": 13,
+   "workers": 5,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "error_kinds": {
+    "HTTP 500": 12,
+    "HTTP 502": 1
+   },
+   "fp_n": 590,
+   "max_sigma": 3.455,
+   "finished_at": 1798803782.4648778,
+   "end_location": "1752613539280563",
+   "frames_per_hour": 1168,
+   "concurrency": {
+    "final": 6,
+    "max_used": 8,
+    "baseline_latency_s": 6.58,
+    "changes": 27,
+    "pauses": 0,
+    "latency_median_s": 17.21,
+    "latency_p90_s": 33.96,
+    "by_level": {
+     "4": [
+      8,
+      20.31
+     ],
+     "5": [
+      24,
+      24.23
+     ],
+     "6": [
+      40,
+      22.67
+     ],
+     "7": [
+      97,
+      18.16
+     ],
+     "8": [
+      276,
+      7.4
+     ]
+    },
+    "in_flight": 6.2,
+    "history": [
+     [
+      -0.0,
+      5
+     ],
+     [
+      0.3,
+      4
+     ],
+     [
+      1.2,
+      5
+     ],
+     [
+      2.1,
+      6
+     ],
+     [
+      2.4,
+      5
+     ],
+     [
+      3.4,
+      6
+     ],
+     [
+      4.3,
+      7
+     ],
+     [
+      5.1,
+      8
+     ],
+     [
+      6.3,
+      7
+     ],
+     [
+      7.6,
+      8
+     ],
+     [
+      8.9,
+      7
+     ],
+     [
+      9.9,
+      8
+     ],
+     [
+      13.5,
+      7
+     ],
+     [
+      14.6,
+      6
+     ],
+     [
+      15.8,
+      7
+     ],
+     [
+      16.6,
+      8
+     ],
+     [
+      17.2,
+      7
+     ],
+     [
+      18.1,
+      8
+     ],
+     [
+      18.6,
+      7
+     ],
+     [
+      19.2,
+      6
+     ],
+     [
+      19.7,
+      5
+     ],
+     [
+      21.4,
+      6
+     ],
+     [
+      22.3,
+      7
+     ],
+     [
+      22.6,
+      8
+     ],
+     [
+      27.0,
+      7
+     ],
+     [
+      27.6,
+      8
+     ],
+     [
+      28.8,
+      7
+     ],
+     [
+      29.4,
+      6
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.08
+  },
+  {
+   "started_at": 1798803794.1070092,
+   "start_location": "6086855442803688",
+   "scanned": 1061,
+   "finds": 0,
+   "errors": 0,
+   "workers": 6,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1061,
+   "max_sigma": 3.61,
+   "finished_at": 1798805600.1423976,
+   "end_location": "6086855442804749",
+   "frames_per_hour": 2115,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 6.14,
+    "changes": 12,
+    "pauses": 0,
+    "latency_median_s": 8.22,
+    "latency_p90_s": 13.39,
+    "by_level": {
+     "6": [
+      32,
+      6.87
+     ],
+     "7": [
+      112,
+      7.51
+     ],
+     "8": [
+      861,
+      8.68
+     ]
+    },
+    "in_flight": 5.8,
+    "history": [
+     [
+      -0.0,
+      6
+     ],
+     [
+      0.2,
+      7
+     ],
+     [
+      0.5,
+      8
+     ],
+     [
+      12.7,
+      7
+     ],
+     [
+      13.1,
+      8
+     ],
+     [
+      16.3,
+      7
+     ],
+     [
+      16.9,
+      8
+     ],
+     [
+      18.0,
+      7
+     ],
+     [
+      19.9,
+      6
+     ],
+     [
+      20.5,
+      7
+     ],
+     [
+      21.1,
+      8
+     ],
+     [
+      26.5,
+      7
+     ],
+     [
+      27.7,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.1
+  },
+  {
+   "started_at": 1798805611.526923,
+   "start_location": "6777302343668060",
+   "scanned": 1047,
+   "finds": 0,
+   "errors": 2,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1047,
+   "max_sigma": 3.823,
+   "error_kinds": {
+    "HTTP 500": 1,
+    "HTTP 502": 1
+   },
+   "finished_at": 1798807421.3939726,
+   "end_location": "6777302343669109",
+   "frames_per_hour": 2083,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 5.14,
+    "changes": 20,
+    "pauses": 0,
+    "latency_median_s": 7.0,
+    "latency_p90_s": 11.73,
+    "by_level": {
+     "5": [
+      8,
+      5.75
+     ],
+     "6": [
+      28,
+      7.94
+     ],
+     "7": [
+      108,
+      7.35
+     ],
+     "8": [
+      808,
+      6.72
+     ]
+    },
+    "in_flight": 5.09,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      4.0,
+      7
+     ],
+     [
+      4.6,
+      6
+     ],
+     [
+      6.6,
+      5
+     ],
+     [
+      6.8,
+      6
+     ],
+     [
+      7.2,
+      7
+     ],
+     [
+      7.7,
+      8
+     ],
+     [
+      11.1,
+      7
+     ],
+     [
+      11.7,
+      8
+     ],
+     [
+      17.5,
+      7
+     ],
+     [
+      18.4,
+      6
+     ],
+     [
+      19.4,
+      7
+     ],
+     [
+      19.6,
+      8
+     ],
+     [
+      21.8,
+      7
+     ],
+     [
+      22.3,
+      8
+     ],
+     [
+      24.0,
+      7
+     ],
+     [
+      24.3,
+      8
+     ],
+     [
+      26.7,
+      7
+     ],
+     [
+      27.2,
+      8
+     ],
+     [
+      29.6,
+      7
+     ],
+     [
+      30.1,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.07
+  },
+  {
+   "started_at": 1798807433.014312,
+   "start_location": "5350672936267838",
+   "scanned": 1122,
+   "finds": 0,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1122,
+   "max_sigma": 3.697,
+   "finished_at": 1798809241.1314297,
+   "end_location": "5350672936268960",
+   "frames_per_hour": 2234,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 7.09,
+    "changes": 16,
+    "pauses": 0,
+    "latency_median_s": 7.82,
+    "latency_p90_s": 12.1,
+    "by_level": {
+     "5": [
+      40,
+      7.59
+     ],
+     "6": [
+      28,
+      8.15
+     ],
+     "7": [
+      148,
+      7.95
+     ],
+     "8": [
+      821,
+      7.46
+     ]
+    },
+    "in_flight": 5.5,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      5.3,
+      7
+     ],
+     [
+      5.8,
+      8
+     ],
+     [
+      15.7,
+      7
+     ],
+     [
+      16.4,
+      8
+     ],
+     [
+      17.3,
+      7
+     ],
+     [
+      18.3,
+      8
+     ],
+     [
+      23.1,
+      7
+     ],
+     [
+      23.5,
+      8
+     ],
+     [
+      24.7,
+      7
+     ],
+     [
+      25.0,
+      8
+     ],
+     [
+      26.5,
+      7
+     ],
+     [
+      26.9,
+      6
+     ],
+     [
+      27.2,
+      5
+     ],
+     [
+      28.4,
+      6
+     ],
+     [
+      29.2,
+      7
+     ],
+     [
+      29.9,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.04
+  },
+  {
+   "started_at": 1798809252.6774652,
+   "start_location": "4929032456093586",
+   "scanned": 1195,
+   "finds": 0,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1195,
+   "max_sigma": 3.95,
+   "finished_at": 1798811061.4040458,
+   "end_location": "4929032456094781",
+   "frames_per_hour": 2378,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 5.18,
+    "changes": 12,
+    "pauses": 0,
+    "latency_median_s": 5.87,
+    "latency_p90_s": 9.71,
+    "by_level": {
+     "7": [
+      104,
+      7.39
+     ],
+     "8": [
+      1036,
+      5.58
+     ]
+    },
+    "in_flight": 4.34,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      2.0,
+      7
+     ],
+     [
+      2.8,
+      8
+     ],
+     [
+      4.5,
+      7
+     ],
+     [
+      5.1,
+      8
+     ],
+     [
+      16.9,
+      7
+     ],
+     [
+      17.2,
+      8
+     ],
+     [
+      20.0,
+      7
+     ],
+     [
+      20.2,
+      8
+     ],
+     [
+      27.3,
+      7
+     ],
+     [
+      27.9,
+      8
+     ],
+     [
+      29.0,
+      7
+     ],
+     [
+      29.3,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.06
+  },
+  {
+   "started_at": 1798811073.5175467,
+   "start_location": "2752807407034213",
+   "scanned": 1188,
+   "finds": 0,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1188,
+   "max_sigma": 3.786,
+   "finished_at": 1798812886.937259,
+   "end_location": "2752807407035401",
+   "frames_per_hour": 2358,
+   "concurrency": {
+    "final": 6,
+    "max_used": 8,
+    "baseline_latency_s": 4.77,
+    "changes": 18,
+    "pauses": 0,
+    "latency_median_s": 6.15,
+    "latency_p90_s": 10.99,
+    "by_level": {
+     "5": [
+      12,
+      5.61
+     ],
+     "6": [
+      48,
+      6.67
+     ],
+     "7": [
+      120,
+      8.04
+     ],
+     "8": [
+      920,
+      5.8
+     ]
+    },
+    "in_flight": 4.57,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      4.2,
+      7
+     ],
+     [
+      4.8,
+      6
+     ],
+     [
+      5.3,
+      7
+     ],
+     [
+      5.6,
+      8
+     ],
+     [
+      10.5,
+      7
+     ],
+     [
+      10.9,
+      8
+     ],
+     [
+      11.3,
+      7
+     ],
+     [
+      12.0,
+      8
+     ],
+     [
+      22.6,
+      7
+     ],
+     [
+      22.9,
+      6
+     ],
+     [
+      23.2,
+      7
+     ],
+     [
+      23.5,
+      8
+     ],
+     [
+      25.1,
+      7
+     ],
+     [
+      26.2,
+      8
+     ],
+     [
+      28.5,
+      7
+     ],
+     [
+      28.8,
+      6
+     ],
+     [
+      29.4,
+      5
+     ],
+     [
+      29.7,
+      6
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.09
+  },
+  {
+   "started_at": 1798812898.451485,
+   "start_location": "4443117613513469",
+   "scanned": 1086,
+   "finds": 1,
+   "errors": 0,
+   "workers": 6,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1086,
+   "max_sigma": 4.131,
+   "finished_at": 1798814705.9413726,
+   "end_location": "4443117613514555",
+   "frames_per_hour": 2163,
+   "concurrency": {
+    "final": 7,
+    "max_used": 8,
+    "baseline_latency_s": 5.5,
+    "changes": 21,
+    "pauses": 0,
+    "latency_median_s": 7.85,
+    "latency_p90_s": 12.46,
+    "by_level": {
+     "6": [
+      16,
+      6.28
+     ],
+     "7": [
+      184,
+      7.79
+     ],
+     "8": [
+      772,
+      7.75
+     ]
+    },
+    "in_flight": 5.56,
+    "history": [
+     [
+      -0.0,
+      6
+     ],
+     [
+      0.2,
+      7
+     ],
+     [
+      0.6,
+      8
+     ],
+     [
+      9.8,
+      7
+     ],
+     [
+      10.4,
+      8
+     ],
+     [
+      13.2,
+      7
+     ],
+     [
+      13.5,
+      6
+     ],
+     [
+      13.8,
+      7
+     ],
+     [
+      14.1,
+      8
+     ],
+     [
+      14.6,
+      7
+     ],
+     [
+      15.2,
+      8
+     ],
+     [
+      15.9,
+      7
+     ],
+     [
+      16.5,
+      8
+     ],
+     [
+      17.6,
+      7
+     ],
+     [
+      18.7,
+      8
+     ],
+     [
+      21.9,
+      7
+     ],
+     [
+      22.5,
+      8
+     ],
+     [
+      24.3,
+      7
+     ],
+     [
+      25.1,
+      8
+     ],
+     [
+      26.6,
+      7
+     ],
+     [
+      27.2,
+      8
+     ],
+     [
+      29.6,
+      7
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.08
+  },
+  {
+   "started_at": 1798814742.8355653,
+   "start_location": "3495074818891625",
+   "scanned": 965,
+   "finds": 0,
+   "errors": 0,
+   "workers": 7,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 965,
+   "max_sigma": 3.621,
+   "finished_at": 1798816551.3251102,
+   "end_location": "3495074818892590",
+   "frames_per_hour": 1921,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 4.12,
+    "changes": 15,
+    "pauses": 0,
+    "latency_median_s": 9.45,
+    "latency_p90_s": 15.48,
+    "by_level": {
+     "5": [
+      8,
+      10.31
+     ],
+     "6": [
+      84,
+      11.62
+     ],
+     "7": [
+      80,
+      8.42
+     ],
+     "8": [
+      708,
+      9.08
+     ]
+    },
+    "in_flight": 6.26,
+    "history": [
+     [
+      -0.0,
+      7
+     ],
+     [
+      0.3,
+      8
+     ],
+     [
+      4.7,
+      7
+     ],
+     [
+      6.4,
+      6
+     ],
+     [
+      6.7,
+      7
+     ],
+     [
+      7.1,
+      8
+     ],
+     [
+      10.2,
+      7
+     ],
+     [
+      11.8,
+      6
+     ],
+     [
+      12.1,
+      7
+     ],
+     [
+      12.4,
+      8
+     ],
+     [
+      14.2,
+      7
+     ],
+     [
+      14.7,
+      6
+     ],
+     [
+      17.2,
+      5
+     ],
+     [
+      17.7,
+      6
+     ],
+     [
+      18.1,
+      7
+     ],
+     [
+      18.4,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.11
+  },
+  {
+   "started_at": 1798816563.3779786,
+   "start_location": "2935488198695745",
+   "scanned": 1183,
+   "finds": 0,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1183,
+   "max_sigma": 3.977,
+   "finished_at": 1798818374.5708175,
+   "end_location": "2935488198696928",
+   "frames_per_hour": 2351,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 5.73,
+    "changes": 10,
+    "pauses": 0,
+    "latency_median_s": 8.13,
+    "latency_p90_s": 11.2,
+    "by_level": {
+     "7": [
+      100,
+      8.3
+     ],
+     "8": [
+      1032,
+      8.04
+     ]
+    },
+    "in_flight": 5.45,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      14.9,
+      7
+     ],
+     [
+      15.4,
+      8
+     ],
+     [
+      17.7,
+      7
+     ],
+     [
+      18.4,
+      8
+     ],
+     [
+      21.6,
+      7
+     ],
+     [
+      21.9,
+      8
+     ],
+     [
+      24.1,
+      7
+     ],
+     [
+      25.1,
+      8
+     ],
+     [
+      27.9,
+      7
+     ],
+     [
+      28.6,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.07
+  },
+  {
+   "started_at": 1798818386.512522,
+   "start_location": "5410631858651665",
+   "scanned": 1165,
+   "finds": 1,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1165,
+   "max_sigma": 4.023,
+   "finished_at": 1798820197.9811106,
+   "end_location": "5410631858652830",
+   "frames_per_hour": 2315,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 7.21,
+    "changes": 14,
+    "pauses": 0,
+    "latency_median_s": 8.17,
+    "latency_p90_s": 12.67,
+    "by_level": {
+     "6": [
+      28,
+      6.83
+     ],
+     "7": [
+      80,
+      8.74
+     ],
+     "8": [
+      987,
+      8.21
+     ]
+    },
+    "in_flight": 5.57,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      5.2,
+      7
+     ],
+     [
+      5.7,
+      6
+     ],
+     [
+      6.2,
+      7
+     ],
+     [
+      6.5,
+      6
+     ],
+     [
+      6.8,
+      7
+     ],
+     [
+      7.1,
+      8
+     ],
+     [
+      9.4,
+      7
+     ],
+     [
+      9.7,
+      8
+     ],
+     [
+      15.3,
+      7
+     ],
+     [
+      15.8,
+      8
+     ],
+     [
+      22.2,
+      7
+     ],
+     [
+      22.8,
+      8
+     ],
+     [
+      27.5,
+      7
+     ],
+     [
+      28.1,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.07
+  },
+  {
+   "started_at": 1798820208.5226421,
+   "start_location": "8839031072531330",
+   "scanned": 1190,
+   "finds": 1,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1190,
+   "max_sigma": 4.301,
+   "finished_at": 1798822015.7237756,
+   "end_location": "8839031072532520",
+   "frames_per_hour": 2371,
+   "concurrency": {
+    "final": 7,
+    "max_used": 8,
+    "baseline_latency_s": 4.83,
+    "changes": 13,
+    "pauses": 0,
+    "latency_median_s": 7.63,
+    "latency_p90_s": 12.25,
+    "by_level": {
+     "7": [
+      126,
+      8.33
+     ],
+     "8": [
+      996,
+      7.32
+     ]
+    },
+    "in_flight": 5.33,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      6.6,
+      7
+     ],
+     [
+      7.0,
+      8
+     ],
+     [
+      11.0,
+      7
+     ],
+     [
+      11.8,
+      8
+     ],
+     [
+      12.6,
+      7
+     ],
+     [
+      13.8,
+      8
+     ],
+     [
+      14.3,
+      7
+     ],
+     [
+      14.6,
+      8
+     ],
+     [
+      23.2,
+      7
+     ],
+     [
+      23.7,
+      8
+     ],
+     [
+      27.6,
+      7
+     ],
+     [
+      28.1,
+      8
+     ],
+     [
+      29.9,
+      7
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.09
+  },
+  {
+   "started_at": 1798822026.5153334,
+   "start_location": "4185354994663495",
+   "scanned": 1186,
+   "finds": 0,
+   "errors": 0,
+   "workers": 7,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1186,
+   "max_sigma": 3.782,
+   "finished_at": 1798823836.0919466,
+   "end_location": "4185354994664681",
+   "frames_per_hour": 2359,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 7.47,
+    "changes": 7,
+    "pauses": 0,
+    "latency_median_s": 9.01,
+    "latency_p90_s": 12.99,
+    "by_level": {
+     "7": [
+      68,
+      9.12
+     ],
+     "8": [
+      1074,
+      8.94
+     ]
+    },
+    "in_flight": 6.18,
+    "history": [
+     [
+      -0.0,
+      7
+     ],
+     [
+      0.2,
+      8
+     ],
+     [
+      9.4,
+      7
+     ],
+     [
+      10.1,
+      8
+     ],
+     [
+      15.3,
+      7
+     ],
+     [
+      15.8,
+      8
+     ],
+     [
+      27.9,
+      7
+     ],
+     [
+      28.5,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.05
+  },
+  {
+   "started_at": 1798823846.89778,
+   "start_location": "3721185448988092",
+   "scanned": 1161,
+   "finds": 0,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1161,
+   "max_sigma": 3.661,
+   "finished_at": 1798825656.6896803,
+   "end_location": "3721185448989253",
+   "frames_per_hour": 2309,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 9.72,
+    "changes": 12,
+    "pauses": 0,
+    "latency_median_s": 9.47,
+    "latency_p90_s": 13.35,
+    "by_level": {
+     "6": [
+      36,
+      8.46
+     ],
+     "7": [
+      88,
+      9.48
+     ],
+     "8": [
+      965,
+      9.35
+     ]
+    },
+    "in_flight": 6.24,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      7.7,
+      7
+     ],
+     [
+      8.1,
+      6
+     ],
+     [
+      9.2,
+      7
+     ],
+     [
+      9.5,
+      8
+     ],
+     [
+      16.8,
+      7
+     ],
+     [
+      17.8,
+      8
+     ],
+     [
+      18.3,
+      7
+     ],
+     [
+      18.6,
+      8
+     ],
+     [
+      21.3,
+      7
+     ],
+     [
+      21.6,
+      8
+     ],
+     [
+      28.6,
+      7
+     ],
+     [
+      29.4,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.09
+  },
+  {
+   "started_at": 1798825667.6165035,
+   "start_location": "3903416188887886",
+   "scanned": 1003,
+   "finds": 1,
+   "errors": 3,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1003,
+   "max_sigma": 4.164,
+   "error_kinds": {
+    "HTTP 500": 3
+   },
+   "finished_at": 1798827485.4011624,
+   "end_location": "3903416188888892",
+   "frames_per_hour": 1986,
+   "concurrency": {
+    "final": 7,
+    "max_used": 8,
+    "baseline_latency_s": 6.08,
+    "changes": 17,
+    "pauses": 0,
+    "latency_median_s": 9.99,
+    "latency_p90_s": 17.35,
+    "by_level": {
+     "4": [
+      8,
+      6.58
+     ],
+     "5": [
+      14,
+      8.57
+     ],
+     "6": [
+      20,
+      8.88
+     ],
+     "7": [
+      72,
+      9.63
+     ],
+     "8": [
+      796,
+      10.07
+     ]
+    },
+    "in_flight": 6.65,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      4.3,
+      7
+     ],
+     [
+      5.3,
+      6
+     ],
+     [
+      5.6,
+      5
+     ],
+     [
+      6.8,
+      4
+     ],
+     [
+      7.2,
+      5
+     ],
+     [
+      7.5,
+      6
+     ],
+     [
+      8.1,
+      7
+     ],
+     [
+      8.5,
+      8
+     ],
+     [
+      10.9,
+      7
+     ],
+     [
+      11.3,
+      8
+     ],
+     [
+      12.8,
+      7
+     ],
+     [
+      13.3,
+      8
+     ],
+     [
+      21.0,
+      7
+     ],
+     [
+      21.4,
+      8
+     ],
+     [
+      27.1,
+      7
+     ],
+     [
+      27.7,
+      8
+     ],
+     [
+      29.8,
+      7
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.13
+  },
+  {
+   "started_at": 1798827496.5548518,
+   "start_location": "5166100737345463",
+   "scanned": 1033,
+   "finds": 0,
+   "errors": 0,
+   "workers": 7,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1033,
+   "max_sigma": 3.663,
+   "finished_at": 1798829322.3378887,
+   "end_location": "5166100737346496",
+   "frames_per_hour": 2037,
+   "concurrency": {
+    "final": 7,
+    "max_used": 8,
+    "baseline_latency_s": 8.69,
+    "changes": 24,
+    "pauses": 0,
+    "latency_median_s": 9.81,
+    "latency_p90_s": 17.02,
+    "by_level": {
+     "5": [
+      16,
+      7.25
+     ],
+     "6": [
+      44,
+      8.37
+     ],
+     "7": [
+      136,
+      9.68
+     ],
+     "8": [
+      708,
+      9.95
+     ]
+    },
+    "in_flight": 6.51,
+    "history": [
+     [
+      -0.0,
+      7
+     ],
+     [
+      0.4,
+      8
+     ],
+     [
+      2.4,
+      7
+     ],
+     [
+      2.8,
+      8
+     ],
+     [
+      4.5,
+      7
+     ],
+     [
+      4.8,
+      8
+     ],
+     [
+      9.9,
+      7
+     ],
+     [
+      10.4,
+      6
+     ],
+     [
+      10.9,
+      5
+     ],
+     [
+      11.4,
+      6
+     ],
+     [
+      12.0,
+      7
+     ],
+     [
+      13.0,
+      6
+     ],
+     [
+      13.5,
+      7
+     ],
+     [
+      13.7,
+      8
+     ],
+     [
+      16.2,
+      7
+     ],
+     [
+      16.5,
+      8
+     ],
+     [
+      18.0,
+      7
+     ],
+     [
+      18.3,
+      8
+     ],
+     [
+      19.3,
+      7
+     ],
+     [
+      20.5,
+      6
+     ],
+     [
+      20.8,
+      7
+     ],
+     [
+      21.3,
+      8
+     ],
+     [
+      26.4,
+      7
+     ],
+     [
+      27.7,
+      8
+     ],
+     [
+      30.3,
+      7
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.08
+  },
+  {
+   "started_at": 1798829332.944264,
+   "start_location": "6209260179316535",
+   "scanned": 1146,
+   "finds": 0,
+   "errors": 0,
+   "workers": 7,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1146,
+   "max_sigma": 3.71,
+   "finished_at": 1798831140.8009365,
+   "end_location": "6209260179317681",
+   "frames_per_hour": 2282,
+   "concurrency": {
+    "final": 7,
+    "max_used": 8,
+    "baseline_latency_s": 6.6,
+    "changes": 10,
+    "pauses": 0,
+    "latency_median_s": 9.45,
+    "latency_p90_s": 14.61,
+    "by_level": {
+     "7": [
+      134,
+      9.61
+     ],
+     "8": [
+      952,
+      9.33
+     ]
+    },
+    "in_flight": 6.38,
+    "history": [
+     [
+      -0.0,
+      7
+     ],
+     [
+      0.4,
+      8
+     ],
+     [
+      3.4,
+      7
+     ],
+     [
+      3.7,
+      8
+     ],
+     [
+      12.1,
+      7
+     ],
+     [
+      13.2,
+      8
+     ],
+     [
+      22.3,
+      7
+     ],
+     [
+      22.8,
+      8
+     ],
+     [
+      26.7,
+      7
+     ],
+     [
+      27.4,
+      8
+     ],
+     [
+      28.9,
+      7
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.12
+  },
+  {
+   "started_at": 1798831151.6992853,
+   "start_location": "6424775205205747",
+   "scanned": 1051,
+   "finds": 0,
+   "errors": 5,
+   "workers": 7,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1051,
+   "max_sigma": 3.996,
+   "error_kinds": {
+    "HTTP 500": 4,
+    "HTTP 502": 1
+   },
+   "finished_at": 1798832960.3807929,
+   "end_location": "6424775205206803",
+   "frames_per_hour": 2092,
+   "concurrency": {
+    "final": 6,
+    "max_used": 8,
+    "baseline_latency_s": 7.96,
+    "changes": 11,
+    "pauses": 0,
+    "latency_median_s": 10.1,
+    "latency_p90_s": 16.06,
+    "by_level": {
+     "6": [
+      29,
+      10.1
+     ],
+     "7": [
+      89,
+      10.56
+     ],
+     "8": [
+      867,
+      9.93
+     ]
+    },
+    "in_flight": 6.85,
+    "history": [
+     [
+      -0.0,
+      7
+     ],
+     [
+      0.3,
+      8
+     ],
+     [
+      3.3,
+      7
+     ],
+     [
+      4.4,
+      8
+     ],
+     [
+      16.0,
+      7
+     ],
+     [
+      17.1,
+      8
+     ],
+     [
+      17.6,
+      7
+     ],
+     [
+      18.1,
+      8
+     ],
+     [
+      24.0,
+      7
+     ],
+     [
+      24.3,
+      8
+     ],
+     [
+      28.6,
+      7
+     ],
+     [
+      29.1,
+      6
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.05
+  },
+  {
+   "started_at": 1798832994.4395018,
+   "start_location": "8631819527476898",
+   "scanned": 1065,
+   "finds": 0,
+   "errors": 0,
+   "workers": 6,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1065,
+   "max_sigma": 3.592,
+   "finished_at": 1798834805.151829,
+   "end_location": "8631819527477963",
+   "frames_per_hour": 2117,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 13.21,
+    "changes": 10,
+    "pauses": 0,
+    "latency_median_s": 10.85,
+    "latency_p90_s": 16.82,
+    "by_level": {
+     "6": [
+      16,
+      8.63
+     ],
+     "7": [
+      112,
+      10.24
+     ],
+     "8": [
+      876,
+      10.92
+     ]
+    },
+    "in_flight": 7.15,
+    "history": [
+     [
+      -0.0,
+      6
+     ],
+     [
+      0.3,
+      7
+     ],
+     [
+      1.2,
+      8
+     ],
+     [
+      5.4,
+      7
+     ],
+     [
+      5.8,
+      6
+     ],
+     [
+      6.1,
+      7
+     ],
+     [
+      6.7,
+      8
+     ],
+     [
+      15.2,
+      7
+     ],
+     [
+      15.9,
+      8
+     ],
+     [
+      25.9,
+      7
+     ],
+     [
+      27.7,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.11
+  },
+  {
+   "started_at": 1798834817.9041524,
+   "start_location": "8656469642688259",
+   "scanned": 1019,
+   "finds": 1,
+   "errors": 4,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1019,
+   "max_sigma": 4.007,
+   "error_kinds": {
+    "HTTP 500": 2,
+    "HTTP 502": 2
+   },
+   "finished_at": 1798836636.007981,
+   "end_location": "8656469642689282",
+   "frames_per_hour": 2018,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 12.45,
+    "changes": 22,
+    "pauses": 0,
+    "latency_median_s": 9.75,
+    "latency_p90_s": 17.02,
+    "by_level": {
+     "6": [
+      72,
+      8.89
+     ],
+     "7": [
+      142,
+      9.39
+     ],
+     "8": [
+      688,
+      9.94
+     ]
+    },
+    "in_flight": 6.42,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      7.8,
+      7
+     ],
+     [
+      8.0,
+      8
+     ],
+     [
+      9.6,
+      7
+     ],
+     [
+      10.5,
+      6
+     ],
+     [
+      10.8,
+      7
+     ],
+     [
+      11.3,
+      8
+     ],
+     [
+      13.0,
+      7
+     ],
+     [
+      14.2,
+      6
+     ],
+     [
+      14.5,
+      7
+     ],
+     [
+      14.8,
+      8
+     ],
+     [
+      17.0,
+      7
+     ],
+     [
+      17.4,
+      8
+     ],
+     [
+      18.2,
+      7
+     ],
+     [
+      18.5,
+      8
+     ],
+     [
+      20.9,
+      7
+     ],
+     [
+      21.3,
+      6
+     ],
+     [
+      22.7,
+      7
+     ],
+     [
+      23.2,
+      8
+     ],
+     [
+      26.1,
+      7
+     ],
+     [
+      27.2,
+      6
+     ],
+     [
+      27.6,
+      7
+     ],
+     [
+      27.9,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.1
+  },
+  {
+   "started_at": 1798836648.365154,
+   "start_location": "2152269677448515",
+   "scanned": 1092,
+   "finds": 1,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1092,
+   "max_sigma": 4.2,
+   "finished_at": 1798838457.3869839,
+   "end_location": "2152269677449607",
+   "frames_per_hour": 2173,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 10.87,
+    "changes": 6,
+    "pauses": 0,
+    "latency_median_s": 10.78,
+    "latency_p90_s": 16.51,
+    "by_level": {
+     "6": [
+      8,
+      7.03
+     ],
+     "7": [
+      24,
+      9.77
+     ],
+     "8": [
+      1024,
+      10.8
+     ]
+    },
+    "in_flight": 7.17,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      5.7,
+      7
+     ],
+     [
+      6.5,
+      6
+     ],
+     [
+      6.8,
+      7
+     ],
+     [
+      7.1,
+      8
+     ],
+     [
+      9.0,
+      7
+     ],
+     [
+      9.3,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.05
+  },
+  {
+   "started_at": 1798838469.4764578,
+   "start_location": "1322775763313202",
+   "scanned": 1087,
+   "finds": 0,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1087,
+   "max_sigma": 3.891,
+   "finished_at": 1798840277.6575205,
+   "end_location": "1322775763314289",
+   "frames_per_hour": 2164,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 8.89,
+    "changes": 10,
+    "pauses": 0,
+    "latency_median_s": 10.26,
+    "latency_p90_s": 15.56,
+    "by_level": {
+     "6": [
+      16,
+      8.03
+     ],
+     "7": [
+      84,
+      8.58
+     ],
+     "8": [
+      924,
+      10.46
+     ]
+    },
+    "in_flight": 6.79,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      7.1,
+      7
+     ],
+     [
+      7.8,
+      8
+     ],
+     [
+      8.7,
+      7
+     ],
+     [
+      9.8,
+      6
+     ],
+     [
+      10.3,
+      7
+     ],
+     [
+      10.6,
+      8
+     ],
+     [
+      20.4,
+      7
+     ],
+     [
+      20.8,
+      8
+     ],
+     [
+      29.3,
+      7
+     ],
+     [
+      29.6,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.08
+  },
+  {
+   "started_at": 1798840289.8901486,
+   "start_location": "415160519757054",
+   "scanned": 1041,
+   "finds": 1,
+   "errors": 2,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1041,
+   "max_sigma": 4.384,
+   "error_kinds": {
+    "HTTP 500": 2
+   },
+   "finished_at": 1798842102.9676807,
+   "end_location": "415160519758097",
+   "frames_per_hour": 2067,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 13.6,
+    "changes": 12,
+    "pauses": 0,
+    "latency_median_s": 10.29,
+    "latency_p90_s": 17.31,
+    "by_level": {
+     "5": [
+      8,
+      8.06
+     ],
+     "6": [
+      15,
+      9.28
+     ],
+     "7": [
+      105,
+      9.7
+     ],
+     "8": [
+      848,
+      10.43
+     ]
+    },
+    "in_flight": 6.7,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      6.6,
+      7
+     ],
+     [
+      7.0,
+      8
+     ],
+     [
+      13.5,
+      7
+     ],
+     [
+      14.4,
+      8
+     ],
+     [
+      16.2,
+      7
+     ],
+     [
+      16.9,
+      6
+     ],
+     [
+      18.5,
+      5
+     ],
+     [
+      18.9,
+      6
+     ],
+     [
+      19.2,
+      7
+     ],
+     [
+      19.6,
+      8
+     ],
+     [
+      21.9,
+      7
+     ],
+     [
+      23.1,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.07
+  },
+  {
+   "started_at": 1798842116.1366336,
+   "start_location": "8462457383346366",
+   "scanned": 1062,
+   "finds": 0,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1062,
+   "max_sigma": 3.818,
+   "finished_at": 1798843934.38346,
+   "end_location": "8462457383347428",
+   "frames_per_hour": 2103,
+   "concurrency": {
+    "final": 6,
+    "max_used": 8,
+    "baseline_latency_s": 8.39,
+    "changes": 16,
+    "pauses": 0,
+    "latency_median_s": 10.32,
+    "latency_p90_s": 15.97,
+    "by_level": {
+     "6": [
+      130,
+      9.71
+     ],
+     "7": [
+      144,
+      9.9
+     ],
+     "8": [
+      692,
+      10.36
+     ]
+    },
+    "in_flight": 6.7,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      4.7,
+      7
+     ],
+     [
+      6.2,
+      8
+     ],
+     [
+      9.4,
+      7
+     ],
+     [
+      10.1,
+      8
+     ],
+     [
+      14.3,
+      7
+     ],
+     [
+      15.3,
+      6
+     ],
+     [
+      17.3,
+      7
+     ],
+     [
+      17.7,
+      8
+     ],
+     [
+      20.4,
+      7
+     ],
+     [
+      20.7,
+      8
+     ],
+     [
+      21.4,
+      7
+     ],
+     [
+      21.8,
+      6
+     ],
+     [
+      23.0,
+      7
+     ],
+     [
+      23.5,
+      8
+     ],
+     [
+      28.6,
+      7
+     ],
+     [
+      29.0,
+      6
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.06
+  },
+  {
+   "started_at": 1798843946.2786536,
+   "start_location": "8191012952871550",
+   "scanned": 1067,
+   "finds": 0,
+   "errors": 0,
+   "workers": 6,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1067,
+   "max_sigma": 3.579,
+   "finished_at": 1798845753.9148288,
+   "end_location": "8191012952872617",
+   "frames_per_hour": 2125,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 10.7,
+    "changes": 10,
+    "pauses": 0,
+    "latency_median_s": 11.37,
+    "latency_p90_s": 16.06,
+    "by_level": {
+     "6": [
+      16,
+      7.51
+     ],
+     "7": [
+      108,
+      9.78
+     ],
+     "8": [
+      884,
+      11.62
+     ]
+    },
+    "in_flight": 7.32,
+    "history": [
+     [
+      -0.0,
+      6
+     ],
+     [
+      0.3,
+      7
+     ],
+     [
+      0.6,
+      8
+     ],
+     [
+      14.4,
+      7
+     ],
+     [
+      14.9,
+      8
+     ],
+     [
+      22.6,
+      7
+     ],
+     [
+      23.8,
+      8
+     ],
+     [
+      24.7,
+      7
+     ],
+     [
+      25.3,
+      6
+     ],
+     [
+      25.6,
+      7
+     ],
+     [
+      26.7,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.07
+  },
+  {
+   "started_at": 1798845766.090074,
+   "start_location": "8656592802013931",
+   "scanned": 928,
+   "finds": 2,
+   "errors": 1,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 928,
+   "max_sigma": 4.186,
+   "error_kinds": {
+    "HTTP 500": 1
+   },
+   "finished_at": 1798847580.2239618,
+   "end_location": "8656592802014860",
+   "frames_per_hour": 1842,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 16.09,
+    "changes": 10,
+    "pauses": 0,
+    "latency_median_s": 12.08,
+    "latency_p90_s": 20.74,
+    "by_level": {
+     "6": [
+      36,
+      10.57
+     ],
+     "7": [
+      58,
+      11.51
+     ],
+     "8": [
+      773,
+      12.14
+     ]
+    },
+    "in_flight": 7.48,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      5.9,
+      7
+     ],
+     [
+      7.1,
+      8
+     ],
+     [
+      8.9,
+      7
+     ],
+     [
+      9.4,
+      8
+     ],
+     [
+      12.7,
+      7
+     ],
+     [
+      13.2,
+      8
+     ],
+     [
+      19.0,
+      7
+     ],
+     [
+      19.8,
+      6
+     ],
+     [
+      21.1,
+      7
+     ],
+     [
+      21.7,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.12
+  },
+  {
+   "started_at": 1798847592.4437258,
+   "start_location": "178690517156010",
+   "scanned": 1020,
+   "finds": 1,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1020,
+   "max_sigma": 4.309,
+   "finished_at": 1798849410.0915306,
+   "end_location": "178690517157030",
+   "frames_per_hour": 2020,
+   "concurrency": {
+    "final": 6,
+    "max_used": 8,
+    "baseline_latency_s": 6.17,
+    "changes": 16,
+    "pauses": 0,
+    "latency_median_s": 10.56,
+    "latency_p90_s": 16.17,
+    "by_level": {
+     "4": [
+      68,
+      8.01
+     ],
+     "5": [
+      16,
+      9.29
+     ],
+     "6": [
+      45,
+      10.44
+     ],
+     "7": [
+      72,
+      11.22
+     ],
+     "8": [
+      728,
+      10.71
+     ]
+    },
+    "in_flight": 6.65,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      6.6,
+      7
+     ],
+     [
+      6.8,
+      8
+     ],
+     [
+      10.9,
+      7
+     ],
+     [
+      11.3,
+      6
+     ],
+     [
+      11.7,
+      5
+     ],
+     [
+      12.1,
+      4
+     ],
+     [
+      14.8,
+      5
+     ],
+     [
+      15.1,
+      6
+     ],
+     [
+      15.9,
+      7
+     ],
+     [
+      16.5,
+      8
+     ],
+     [
+      17.1,
+      7
+     ],
+     [
+      18.1,
+      8
+     ],
+     [
+      26.2,
+      7
+     ],
+     [
+      26.6,
+      8
+     ],
+     [
+      29.0,
+      7
+     ],
+     [
+      29.5,
+      6
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.16
+  },
+  {
+   "started_at": 1798849422.351807,
+   "start_location": "3373784103209548",
+   "scanned": 986,
+   "finds": 0,
+   "errors": 0,
+   "workers": 6,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 986,
+   "max_sigma": 3.669,
+   "finished_at": 1798851233.642842,
+   "end_location": "3373784103210534",
+   "frames_per_hour": 1960,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 10.91,
+    "changes": 4,
+    "pauses": 0,
+    "latency_median_s": 12.66,
+    "latency_p90_s": 20.92,
+    "by_level": {
+     "6": [
+      8,
+      7.17
+     ],
+     "7": [
+      16,
+      9.55
+     ],
+     "8": [
+      938,
+      12.79
+     ]
+    },
+    "in_flight": 7.64,
+    "history": [
+     [
+      -0.0,
+      6
+     ],
+     [
+      0.2,
+      7
+     ],
+     [
+      0.5,
+      8
+     ],
+     [
+      1.8,
+      7
+     ],
+     [
+      2.2,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.07
+  },
+  {
+   "started_at": 1798851285.950797,
+   "start_location": "7807082159685709",
+   "scanned": 1115,
+   "finds": 0,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1115,
+   "max_sigma": 3.753,
+   "finished_at": 1798853096.1454864,
+   "end_location": "7807082159686824",
+   "frames_per_hour": 2217,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 12.77,
+    "changes": 0,
+    "pauses": 0,
+    "latency_median_s": 11.33,
+    "latency_p90_s": 16.44,
+    "by_level": {
+     "8": [
+      1115,
+      11.33
+     ]
+    },
+    "in_flight": 7.4,
+    "history": [
+     [
+      -0.0,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.04
+  },
+  {
+   "started_at": 1798853106.9049246,
+   "start_location": "3394402748742304",
+   "scanned": 1005,
+   "finds": 0,
+   "errors": 1,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1005,
+   "max_sigma": 3.467,
+   "error_kinds": {
+    "HTTP 500": 1
+   },
+   "finished_at": 1798854913.4983575,
+   "end_location": "3394402748743310",
+   "frames_per_hour": 2003,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 10.88,
+    "changes": 12,
+    "pauses": 0,
+    "latency_median_s": 9.86,
+    "latency_p90_s": 16.53,
+    "by_level": {
+     "6": [
+      52,
+      8.92
+     ],
+     "7": [
+      64,
+      9.96
+     ],
+     "8": [
+      817,
+      9.92
+     ]
+    },
+    "in_flight": 6.7,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      6.4,
+      7
+     ],
+     [
+      6.9,
+      8
+     ],
+     [
+      11.7,
+      7
+     ],
+     [
+      13.2,
+      6
+     ],
+     [
+      14.5,
+      7
+     ],
+     [
+      14.9,
+      8
+     ],
+     [
+      20.3,
+      7
+     ],
+     [
+      21.5,
+      6
+     ],
+     [
+      21.8,
+      7
+     ],
+     [
+      22.1,
+      8
+     ],
+     [
+      24.2,
+      7
+     ],
+     [
+      24.8,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.08
+  },
+  {
+   "started_at": 1798854923.9233305,
+   "start_location": "2722749574331219",
+   "scanned": 995,
+   "finds": 0,
+   "errors": 2,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 995,
+   "max_sigma": 3.999,
+   "error_kinds": {
+    "HTTP 500": 2
+   },
+   "finished_at": 1798856729.777156,
+   "end_location": "2722749574332216",
+   "frames_per_hour": 1984,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 7.98,
+    "changes": 10,
+    "pauses": 0,
+    "latency_median_s": 10.54,
+    "latency_p90_s": 15.51,
+    "by_level": {
+     "4": [
+      8,
+      8.18
+     ],
+     "5": [
+      16,
+      18.41
+     ],
+     "6": [
+      16,
+      9.99
+     ],
+     "7": [
+      32,
+      11.72
+     ],
+     "8": [
+      871,
+      10.42
+     ]
+    },
+    "in_flight": 6.74,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      7.4,
+      7
+     ],
+     [
+      8.5,
+      6
+     ],
+     [
+      9.9,
+      5
+     ],
+     [
+      11.8,
+      4
+     ],
+     [
+      12.3,
+      5
+     ],
+     [
+      12.6,
+      6
+     ],
+     [
+      12.9,
+      7
+     ],
+     [
+      13.3,
+      8
+     ],
+     [
+      17.1,
+      7
+     ],
+     [
+      18.0,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.15
+  },
+  {
+   "started_at": 1798856740.3684099,
+   "start_location": "7666135962849551",
+   "scanned": 1164,
+   "finds": 2,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1164,
+   "max_sigma": 4.12,
+   "finished_at": 1798858548.0816367,
+   "end_location": "7666135962850715",
+   "frames_per_hour": 2318,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 7.3,
+    "changes": 14,
+    "pauses": 0,
+    "latency_median_s": 9.12,
+    "latency_p90_s": 13.51,
+    "by_level": {
+     "7": [
+      128,
+      9.17
+     ],
+     "8": [
+      957,
+      8.95
+     ]
+    },
+    "in_flight": 6.12,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      4.8,
+      7
+     ],
+     [
+      5.6,
+      8
+     ],
+     [
+      6.5,
+      7
+     ],
+     [
+      7.4,
+      8
+     ],
+     [
+      9.8,
+      7
+     ],
+     [
+      10.1,
+      8
+     ],
+     [
+      16.9,
+      7
+     ],
+     [
+      17.6,
+      8
+     ],
+     [
+      19.6,
+      7
+     ],
+     [
+      20.5,
+      8
+     ],
+     [
+      25.8,
+      7
+     ],
+     [
+      26.1,
+      8
+     ],
+     [
+      26.6,
+      7
+     ],
+     [
+      26.9,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.08
+  },
+  {
+   "started_at": 1798858558.3161695,
+   "start_location": "8955009830804799",
+   "scanned": 1118,
+   "finds": 2,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1118,
+   "max_sigma": 4.226,
+   "finished_at": 1798860368.9937263,
+   "end_location": "8955009830805917",
+   "frames_per_hour": 2223,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 11.33,
+    "changes": 8,
+    "pauses": 0,
+    "latency_median_s": 9.84,
+    "latency_p90_s": 15.51,
+    "by_level": {
+     "7": [
+      48,
+      11.2
+     ],
+     "8": [
+      1020,
+      9.6
+     ]
+    },
+    "in_flight": 6.49,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      12.9,
+      7
+     ],
+     [
+      13.2,
+      8
+     ],
+     [
+      16.6,
+      7
+     ],
+     [
+      17.5,
+      8
+     ],
+     [
+      23.2,
+      7
+     ],
+     [
+      23.9,
+      8
+     ],
+     [
+      27.7,
+      7
+     ],
+     [
+      28.0,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.11
+  },
+  {
+   "started_at": 1798860379.2575905,
+   "start_location": "1007759992561474",
+   "scanned": 1070,
+   "finds": 0,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1070,
+   "max_sigma": 3.76,
+   "finished_at": 1798862190.777043,
+   "end_location": "1007759992562544",
+   "frames_per_hour": 2126,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 11.83,
+    "changes": 4,
+    "pauses": 0,
+    "latency_median_s": 11.84,
+    "latency_p90_s": 17.25,
+    "by_level": {
+     "7": [
+      24,
+      10.89
+     ],
+     "8": [
+      1020,
+      11.88
+     ]
+    },
+    "in_flight": 7.5,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      4.8,
+      7
+     ],
+     [
+      5.4,
+      8
+     ],
+     [
+      29.0,
+      7
+     ],
+     [
+      29.4,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.08
+  },
+  {
+   "started_at": 1798862201.137346,
+   "start_location": "5530900645164272",
+   "scanned": 1130,
+   "finds": 0,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1130,
+   "max_sigma": 3.931,
+   "finished_at": 1798864011.8611586,
+   "end_location": "5530900645165402",
+   "frames_per_hour": 2247,
+   "concurrency": {
+    "final": 7,
+    "max_used": 8,
+    "baseline_latency_s": 7.14,
+    "changes": 15,
+    "pauses": 0,
+    "latency_median_s": 9.38,
+    "latency_p90_s": 14.25,
+    "by_level": {
+     "6": [
+      60,
+      9.08
+     ],
+     "7": [
+      105,
+      9.38
+     ],
+     "8": [
+      872,
+      9.41
+     ]
+    },
+    "in_flight": 6.3,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      5.9,
+      7
+     ],
+     [
+      6.3,
+      6
+     ],
+     [
+      7.7,
+      7
+     ],
+     [
+      7.9,
+      8
+     ],
+     [
+      9.1,
+      7
+     ],
+     [
+      9.8,
+      8
+     ],
+     [
+      24.5,
+      7
+     ],
+     [
+      25.0,
+      8
+     ],
+     [
+      25.7,
+      7
+     ],
+     [
+      26.0,
+      8
+     ],
+     [
+      27.4,
+      7
+     ],
+     [
+      27.8,
+      6
+     ],
+     [
+      28.4,
+      7
+     ],
+     [
+      28.9,
+      8
+     ],
+     [
+      29.5,
+      7
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.07
+  },
+  {
+   "started_at": 1798864022.869905,
+   "start_location": "413687497594917",
+   "scanned": 1157,
+   "finds": 0,
+   "errors": 0,
+   "workers": 7,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1157,
+   "max_sigma": 3.811,
+   "finished_at": 1798865831.7851644,
+   "end_location": "413687497596074",
+   "frames_per_hour": 2303,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 9.0,
+    "changes": 3,
+    "pauses": 0,
+    "latency_median_s": 9.98,
+    "latency_p90_s": 14.02,
+    "by_level": {
+     "7": [
+      32,
+      9.52
+     ],
+     "8": [
+      1107,
+      10.0
+     ]
+    },
+    "in_flight": 6.64,
+    "history": [
+     [
+      -0.0,
+      7
+     ],
+     [
+      0.3,
+      8
+     ],
+     [
+      18.0,
+      7
+     ],
+     [
+      18.7,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.09
+  },
+  {
+   "started_at": 1798865842.7096121,
+   "start_location": "5005479727069316",
+   "scanned": 1049,
+   "finds": 0,
+   "errors": 2,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1049,
+   "max_sigma": 3.923,
+   "error_kinds": {
+    "HTTP 500": 2
+   },
+   "finished_at": 1798867653.381493,
+   "end_location": "5005479727070367",
+   "frames_per_hour": 2086,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 11.92,
+    "changes": 14,
+    "pauses": 0,
+    "latency_median_s": 9.5,
+    "latency_p90_s": 14.47,
+    "by_level": {
+     "6": [
+      16,
+      8.14
+     ],
+     "7": [
+      75,
+      9.27
+     ],
+     "8": [
+      871,
+      9.55
+     ]
+    },
+    "in_flight": 6.5,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      7.6,
+      7
+     ],
+     [
+      9.1,
+      6
+     ],
+     [
+      9.4,
+      7
+     ],
+     [
+      9.7,
+      8
+     ],
+     [
+      15.8,
+      7
+     ],
+     [
+      16.5,
+      8
+     ],
+     [
+      18.9,
+      7
+     ],
+     [
+      19.2,
+      8
+     ],
+     [
+      22.5,
+      7
+     ],
+     [
+      22.8,
+      8
+     ],
+     [
+      24.4,
+      7
+     ],
+     [
+      25.7,
+      6
+     ],
+     [
+      26.0,
+      7
+     ],
+     [
+      26.4,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.08
+  },
+  {
+   "started_at": 1798867664.0349042,
+   "start_location": "4387500806728537",
+   "scanned": 1135,
+   "finds": 1,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1135,
+   "max_sigma": 4.027,
+   "finished_at": 1798869474.395735,
+   "end_location": "4387500806729672",
+   "frames_per_hour": 2257,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 11.77,
+    "changes": 14,
+    "pauses": 0,
+    "latency_median_s": 8.52,
+    "latency_p90_s": 12.97,
+    "by_level": {
+     "7": [
+      108,
+      8.21
+     ],
+     "8": [
+      948,
+      8.47
+     ]
+    },
+    "in_flight": 5.9,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      3.4,
+      7
+     ],
+     [
+      3.6,
+      8
+     ],
+     [
+      4.8,
+      7
+     ],
+     [
+      5.4,
+      8
+     ],
+     [
+      6.9,
+      7
+     ],
+     [
+      7.5,
+      8
+     ],
+     [
+      13.9,
+      7
+     ],
+     [
+      14.2,
+      8
+     ],
+     [
+      21.1,
+      7
+     ],
+     [
+      21.7,
+      8
+     ],
+     [
+      22.8,
+      7
+     ],
+     [
+      23.2,
+      8
+     ],
+     [
+      25.9,
+      7
+     ],
+     [
+      26.5,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.05
+  },
+  {
+   "started_at": 1798869513.5144033,
+   "start_location": "6346610343560909",
+   "scanned": 1114,
+   "finds": 0,
+   "errors": 1,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1114,
+   "max_sigma": 3.665,
+   "error_kinds": {
+    "HTTP 500": 1
+   },
+   "finished_at": 1798871323.302784,
+   "end_location": "6346610343562024",
+   "frames_per_hour": 2216,
+   "concurrency": {
+    "final": 6,
+    "max_used": 8,
+    "baseline_latency_s": 3.92,
+    "changes": 16,
+    "pauses": 0,
+    "latency_median_s": 8.91,
+    "latency_p90_s": 12.57,
+    "by_level": {
+     "6": [
+      44,
+      9.55
+     ],
+     "7": [
+      88,
+      7.54
+     ],
+     "8": [
+      888,
+      9.15
+     ]
+    },
+    "in_flight": 6.01,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      12.4,
+      7
+     ],
+     [
+      12.8,
+      8
+     ],
+     [
+      13.8,
+      7
+     ],
+     [
+      14.2,
+      8
+     ],
+     [
+      15.2,
+      7
+     ],
+     [
+      16.5,
+      6
+     ],
+     [
+      17.7,
+      7
+     ],
+     [
+      17.9,
+      8
+     ],
+     [
+      20.8,
+      7
+     ],
+     [
+      21.1,
+      8
+     ],
+     [
+      27.1,
+      7
+     ],
+     [
+      27.5,
+      8
+     ],
+     [
+      28.5,
+      7
+     ],
+     [
+      29.1,
+      8
+     ],
+     [
+      29.6,
+      7
+     ],
+     [
+      29.9,
+      6
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.14
+  },
+  {
+   "started_at": 1798871332.8780935,
+   "start_location": "5753228651161710",
+   "scanned": 1171,
+   "finds": 1,
+   "errors": 0,
+   "workers": 6,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1171,
+   "max_sigma": 4.039,
+   "finished_at": 1798873140.662205,
+   "end_location": "5753228651162881",
+   "frames_per_hour": 2332,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 9.0,
+    "changes": 18,
+    "pauses": 0,
+    "latency_median_s": 8.35,
+    "latency_p90_s": 12.32,
+    "by_level": {
+     "6": [
+      16,
+      6.53
+     ],
+     "7": [
+      132,
+      8.45
+     ],
+     "8": [
+      934,
+      8.26
+     ]
+    },
+    "in_flight": 5.58,
+    "history": [
+     [
+      -0.0,
+      6
+     ],
+     [
+      0.2,
+      7
+     ],
+     [
+      0.6,
+      8
+     ],
+     [
+      2.3,
+      7
+     ],
+     [
+      2.8,
+      8
+     ],
+     [
+      6.6,
+      7
+     ],
+     [
+      6.9,
+      8
+     ],
+     [
+      10.7,
+      7
+     ],
+     [
+      11.2,
+      8
+     ],
+     [
+      14.4,
+      7
+     ],
+     [
+      15.8,
+      8
+     ],
+     [
+      17.1,
+      7
+     ],
+     [
+      17.5,
+      8
+     ],
+     [
+      18.1,
+      7
+     ],
+     [
+      18.4,
+      8
+     ],
+     [
+      20.0,
+      7
+     ],
+     [
+      20.4,
+      6
+     ],
+     [
+      20.6,
+      7
+     ],
+     [
+      20.9,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.12
+  },
+  {
+   "started_at": 1798873151.07365,
+   "start_location": "4417596143214770",
+   "scanned": 1182,
+   "finds": 1,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1182,
+   "max_sigma": 4.063,
+   "finished_at": 1798874959.8654692,
+   "end_location": "4417596143215952",
+   "frames_per_hour": 2353,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 6.74,
+    "changes": 8,
+    "pauses": 0,
+    "latency_median_s": 9.18,
+    "latency_p90_s": 13.2,
+    "by_level": {
+     "7": [
+      72,
+      8.15
+     ],
+     "8": [
+      1065,
+      9.21
+     ]
+    },
+    "in_flight": 6.05,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      11.8,
+      7
+     ],
+     [
+      12.3,
+      8
+     ],
+     [
+      13.8,
+      7
+     ],
+     [
+      15.2,
+      8
+     ],
+     [
+      25.9,
+      7
+     ],
+     [
+      26.3,
+      8
+     ],
+     [
+      29.0,
+      7
+     ],
+     [
+      29.2,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.09
+  },
+  {
+   "started_at": 1798874969.1556273,
+   "start_location": "5578052360011529",
+   "scanned": 1152,
+   "finds": 0,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1152,
+   "max_sigma": 3.778,
+   "finished_at": 1798876777.335,
+   "end_location": "5578052360012681",
+   "frames_per_hour": 2294,
+   "concurrency": {
+    "final": 7,
+    "max_used": 8,
+    "baseline_latency_s": 5.58,
+    "changes": 27,
+    "pauses": 0,
+    "latency_median_s": 8.52,
+    "latency_p90_s": 13.21,
+    "by_level": {
+     "5": [
+      28,
+      7.01
+     ],
+     "6": [
+      56,
+      7.09
+     ],
+     "7": [
+      136,
+      8.43
+     ],
+     "8": [
+      800,
+      8.67
+     ]
+    },
+    "in_flight": 5.79,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      3.2,
+      7
+     ],
+     [
+      3.5,
+      8
+     ],
+     [
+      6.0,
+      7
+     ],
+     [
+      6.4,
+      6
+     ],
+     [
+      6.7,
+      7
+     ],
+     [
+      7.2,
+      8
+     ],
+     [
+      9.3,
+      7
+     ],
+     [
+      9.7,
+      6
+     ],
+     [
+      10.1,
+      5
+     ],
+     [
+      11.0,
+      6
+     ],
+     [
+      11.2,
+      7
+     ],
+     [
+      11.6,
+      6
+     ],
+     [
+      12.2,
+      7
+     ],
+     [
+      12.5,
+      8
+     ],
+     [
+      13.4,
+      7
+     ],
+     [
+      13.7,
+      6
+     ],
+     [
+      14.1,
+      7
+     ],
+     [
+      14.3,
+      8
+     ],
+     [
+      15.1,
+      7
+     ],
+     [
+      15.8,
+      8
+     ],
+     [
+      21.2,
+      7
+     ],
+     [
+      21.5,
+      8
+     ],
+     [
+      24.3,
+      7
+     ],
+     [
+      24.6,
+      8
+     ],
+     [
+      27.3,
+      7
+     ],
+     [
+      27.7,
+      8
+     ],
+     [
+      30.1,
+      7
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.1
+  },
+  {
+   "started_at": 1798876786.576651,
+   "start_location": "8571514922334905",
+   "scanned": 1183,
+   "finds": 1,
+   "errors": 0,
+   "workers": 7,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1183,
+   "max_sigma": 4.091,
+   "finished_at": 1798878593.6771553,
+   "end_location": "8571514922336088",
+   "frames_per_hour": 2357,
+   "concurrency": {
+    "final": 7,
+    "max_used": 8,
+    "baseline_latency_s": 6.14,
+    "changes": 22,
+    "pauses": 0,
+    "latency_median_s": 7.31,
+    "latency_p90_s": 11.91,
+    "by_level": {
+     "7": [
+      204,
+      7.73
+     ],
+     "8": [
+      868,
+      6.68
+     ]
+    },
+    "in_flight": 5.16,
+    "history": [
+     [
+      -0.0,
+      7
+     ],
+     [
+      0.3,
+      8
+     ],
+     [
+      3.0,
+      7
+     ],
+     [
+      3.6,
+      8
+     ],
+     [
+      5.1,
+      7
+     ],
+     [
+      5.4,
+      8
+     ],
+     [
+      8.8,
+      7
+     ],
+     [
+      9.8,
+      8
+     ],
+     [
+      13.7,
+      7
+     ],
+     [
+      14.2,
+      8
+     ],
+     [
+      15.9,
+      7
+     ],
+     [
+      16.4,
+      8
+     ],
+     [
+      17.3,
+      7
+     ],
+     [
+      17.6,
+      8
+     ],
+     [
+      23.9,
+      7
+     ],
+     [
+      24.4,
+      8
+     ],
+     [
+      25.4,
+      7
+     ],
+     [
+      25.7,
+      8
+     ],
+     [
+      26.3,
+      7
+     ],
+     [
+      27.2,
+      8
+     ],
+     [
+      27.6,
+      7
+     ],
+     [
+      28.2,
+      8
+     ],
+     [
+      30.0,
+      7
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.08
+  },
+  {
+   "started_at": 1798878603.0668163,
+   "start_location": "8614632955847692",
+   "scanned": 1145,
+   "finds": 0,
+   "errors": 0,
+   "workers": 7,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1145,
+   "max_sigma": 3.852,
+   "finished_at": 1798880412.1565285,
+   "end_location": "8614632955848837",
+   "frames_per_hour": 2278,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 10.98,
+    "changes": 9,
+    "pauses": 0,
+    "latency_median_s": 9.53,
+    "latency_p90_s": 14.32,
+    "by_level": {
+     "7": [
+      60,
+      8.44
+     ],
+     "8": [
+      1036,
+      9.67
+     ]
+    },
+    "in_flight": 6.4,
+    "history": [
+     [
+      -0.0,
+      7
+     ],
+     [
+      0.2,
+      8
+     ],
+     [
+      2.5,
+      7
+     ],
+     [
+      3.1,
+      8
+     ],
+     [
+      5.4,
+      7
+     ],
+     [
+      5.7,
+      8
+     ],
+     [
+      8.5,
+      7
+     ],
+     [
+      9.0,
+      8
+     ],
+     [
+      15.2,
+      7
+     ],
+     [
+      15.6,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.12
+  },
+  {
+   "started_at": 1798880422.0261123,
+   "start_location": "3011780581988971",
+   "scanned": 1173,
+   "finds": 0,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1173,
+   "max_sigma": 3.738,
+   "finished_at": 1798882267.2787642,
+   "end_location": "3011780581990144",
+   "frames_per_hour": 2288,
+   "concurrency": {
+    "final": 7,
+    "max_used": 8,
+    "baseline_latency_s": 7.02,
+    "changes": 23,
+    "pauses": 0,
+    "latency_median_s": 8.48,
+    "latency_p90_s": 12.78,
+    "by_level": {
+     "7": [
+      212,
+      8.09
+     ],
+     "8": [
+      848,
+      8.37
+     ]
+    },
+    "in_flight": 5.58,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      1.2,
+      7
+     ],
+     [
+      1.6,
+      8
+     ],
+     [
+      3.0,
+      7
+     ],
+     [
+      3.5,
+      8
+     ],
+     [
+      9.2,
+      7
+     ],
+     [
+      9.4,
+      8
+     ],
+     [
+      10.1,
+      7
+     ],
+     [
+      10.6,
+      8
+     ],
+     [
+      11.3,
+      7
+     ],
+     [
+      11.7,
+      8
+     ],
+     [
+      12.8,
+      7
+     ],
+     [
+      13.2,
+      8
+     ],
+     [
+      14.3,
+      7
+     ],
+     [
+      14.8,
+      8
+     ],
+     [
+      15.8,
+      7
+     ],
+     [
+      16.3,
+      8
+     ],
+     [
+      17.1,
+      7
+     ],
+     [
+      17.8,
+      8
+     ],
+     [
+      18.5,
+      7
+     ],
+     [
+      19.9,
+      8
+     ],
+     [
+      25.0,
+      7
+     ],
+     [
+      25.7,
+      8
+     ],
+     [
+      30.7,
+      7
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.07
+  },
+  {
+   "started_at": 1798882277.1767397,
+   "start_location": "6421519486525069",
+   "scanned": 1179,
+   "finds": 2,
+   "errors": 0,
+   "workers": 7,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1179,
+   "max_sigma": 4.061,
+   "finished_at": 1798884085.6018198,
+   "end_location": "6421519486526248",
+   "frames_per_hour": 2347,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 6.64,
+    "changes": 7,
+    "pauses": 0,
+    "latency_median_s": 9.42,
+    "latency_p90_s": 13.43,
+    "by_level": {
+     "6": [
+      16,
+      7.88
+     ],
+     "7": [
+      68,
+      8.8
+     ],
+     "8": [
+      1057,
+      9.6
+     ]
+    },
+    "in_flight": 6.15,
+    "history": [
+     [
+      -0.0,
+      7
+     ],
+     [
+      0.2,
+      8
+     ],
+     [
+      4.4,
+      7
+     ],
+     [
+      4.9,
+      6
+     ],
+     [
+      5.4,
+      7
+     ],
+     [
+      6.2,
+      8
+     ],
+     [
+      28.3,
+      7
+     ],
+     [
+      28.8,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.11
+  },
+  {
+   "started_at": 1798884095.066119,
+   "start_location": "7014941580495465",
+   "scanned": 1140,
+   "finds": 0,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1140,
+   "max_sigma": 3.776,
+   "finished_at": 1798885901.4352982,
+   "end_location": "7014941580496605",
+   "frames_per_hour": 2272,
+   "concurrency": {
+    "final": 6,
+    "max_used": 8,
+    "baseline_latency_s": 6.6,
+    "changes": 22,
+    "pauses": 0,
+    "latency_median_s": 8.11,
+    "latency_p90_s": 13.36,
+    "by_level": {
+     "6": [
+      36,
+      9.06
+     ],
+     "7": [
+      188,
+      8.5
+     ],
+     "8": [
+      800,
+      7.6
+     ]
+    },
+    "in_flight": 5.6,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      5.3,
+      7
+     ],
+     [
+      6.0,
+      8
+     ],
+     [
+      6.8,
+      7
+     ],
+     [
+      7.6,
+      6
+     ],
+     [
+      8.3,
+      7
+     ],
+     [
+      9.1,
+      6
+     ],
+     [
+      9.4,
+      7
+     ],
+     [
+      9.6,
+      8
+     ],
+     [
+      10.9,
+      7
+     ],
+     [
+      11.2,
+      8
+     ],
+     [
+      11.6,
+      7
+     ],
+     [
+      12.3,
+      8
+     ],
+     [
+      12.8,
+      7
+     ],
+     [
+      13.2,
+      8
+     ],
+     [
+      16.7,
+      7
+     ],
+     [
+      17.0,
+      8
+     ],
+     [
+      20.7,
+      7
+     ],
+     [
+      22.2,
+      8
+     ],
+     [
+      28.6,
+      7
+     ],
+     [
+      29.3,
+      6
+     ],
+     [
+      29.6,
+      7
+     ],
+     [
+      30.1,
+      6
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.06
+  },
+  {
+   "started_at": 1798885911.4736252,
+   "start_location": "3886434890305979",
+   "scanned": 1144,
+   "finds": 0,
+   "errors": 0,
+   "workers": 6,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1144,
+   "max_sigma": 3.526,
+   "finished_at": 1798887721.6636384,
+   "end_location": "3886434890307123",
+   "frames_per_hour": 2275,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 7.36,
+    "changes": 16,
+    "pauses": 0,
+    "latency_median_s": 9.0,
+    "latency_p90_s": 13.9,
+    "by_level": {
+     "5": [
+      20,
+      7.05
+     ],
+     "6": [
+      64,
+      8.28
+     ],
+     "7": [
+      148,
+      9.43
+     ],
+     "8": [
+      825,
+      8.85
+     ]
+    },
+    "in_flight": 5.95,
+    "history": [
+     [
+      -0.0,
+      6
+     ],
+     [
+      0.2,
+      7
+     ],
+     [
+      0.6,
+      8
+     ],
+     [
+      2.4,
+      7
+     ],
+     [
+      3.4,
+      8
+     ],
+     [
+      6.7,
+      7
+     ],
+     [
+      7.7,
+      8
+     ],
+     [
+      17.2,
+      7
+     ],
+     [
+      17.9,
+      8
+     ],
+     [
+      18.7,
+      7
+     ],
+     [
+      19.0,
+      6
+     ],
+     [
+      19.7,
+      5
+     ],
+     [
+      20.3,
+      6
+     ],
+     [
+      21.2,
+      7
+     ],
+     [
+      21.9,
+      6
+     ],
+     [
+      22.2,
+      7
+     ],
+     [
+      22.7,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.09
+  },
+  {
+   "started_at": 1798887764.855946,
+   "start_location": "5621981452841151",
+   "scanned": 1111,
+   "finds": 2,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1111,
+   "max_sigma": 4.048,
+   "finished_at": 1798889574.1075697,
+   "end_location": "5621981452842262",
+   "frames_per_hour": 2211,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 9.82,
+    "changes": 18,
+    "pauses": 0,
+    "latency_median_s": 9.42,
+    "latency_p90_s": 14.31,
+    "by_level": {
+     "6": [
+      16,
+      7.83
+     ],
+     "7": [
+      132,
+      8.91
+     ],
+     "8": [
+      859,
+      9.57
+     ]
+    },
+    "in_flight": 6.3,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      4.5,
+      7
+     ],
+     [
+      4.8,
+      8
+     ],
+     [
+      7.9,
+      7
+     ],
+     [
+      8.8,
+      6
+     ],
+     [
+      9.0,
+      7
+     ],
+     [
+      9.5,
+      8
+     ],
+     [
+      13.5,
+      7
+     ],
+     [
+      13.8,
+      8
+     ],
+     [
+      18.0,
+      7
+     ],
+     [
+      18.6,
+      8
+     ],
+     [
+      23.8,
+      7
+     ],
+     [
+      24.8,
+      8
+     ],
+     [
+      25.8,
+      7
+     ],
+     [
+      26.9,
+      6
+     ],
+     [
+      27.4,
+      7
+     ],
+     [
+      27.7,
+      8
+     ],
+     [
+      28.3,
+      7
+     ],
+     [
+      28.6,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.11
+  },
+  {
+   "started_at": 1798889584.6598299,
+   "start_location": "5802196481150055",
+   "scanned": 1051,
+   "finds": 0,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1051,
+   "max_sigma": 3.587,
+   "finished_at": 1798891403.552354,
+   "end_location": "5802196481151106",
+   "frames_per_hour": 2080,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 12.61,
+    "changes": 2,
+    "pauses": 0,
+    "latency_median_s": 12.81,
+    "latency_p90_s": 17.46,
+    "by_level": {
+     "7": [
+      8,
+      12.23
+     ],
+     "8": [
+      1030,
+      12.79
+     ]
+    },
+    "in_flight": 7.76,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      10.6,
+      7
+     ],
+     [
+      11.0,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.05
+  },
+  {
+   "started_at": 1798891414.4193277,
+   "start_location": "6822506278160104",
+   "scanned": 977,
+   "finds": 2,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 977,
+   "max_sigma": 4.165,
+   "finished_at": 1798893234.7362208,
+   "end_location": "6822506278161081",
+   "frames_per_hour": 1932,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 13.45,
+    "changes": 4,
+    "pauses": 0,
+    "latency_median_s": 12.82,
+    "latency_p90_s": 19.31,
+    "by_level": {
+     "7": [
+      16,
+      11.19
+     ],
+     "8": [
+      937,
+      12.84
+     ]
+    },
+    "in_flight": 7.83,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      4.0,
+      7
+     ],
+     [
+      4.4,
+      8
+     ],
+     [
+      28.4,
+      7
+     ],
+     [
+      28.8,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.1
+  },
+  {
+   "started_at": 1798893245.2942004,
+   "start_location": "2338538872954250",
+   "scanned": 628,
+   "finds": 0,
+   "errors": 2,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 628,
+   "max_sigma": 3.823,
+   "error_kinds": {
+    "HTTP 500": 2
+   },
+   "finished_at": 1798895103.3236644,
+   "end_location": "2338538872954880",
+   "frames_per_hour": 1217,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 22.25,
+    "changes": 6,
+    "pauses": 0,
+    "latency_median_s": 18.32,
+    "latency_p90_s": 37.21,
+    "by_level": {
+     "6": [
+      12,
+      24.4
+     ],
+     "7": [
+      35,
+      26.6
+     ],
+     "8": [
+      546,
+      17.79
+     ]
+    },
+    "in_flight": 7.63,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      8.3,
+      7
+     ],
+     [
+      9.8,
+      6
+     ],
+     [
+      11.2,
+      7
+     ],
+     [
+      11.6,
+      8
+     ],
+     [
+      24.9,
+      7
+     ],
+     [
+      26.7,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.14
+  },
+  {
+   "started_at": 1798895114.0652628,
+   "start_location": "2899259559564312",
+   "scanned": 170,
+   "finds": 0,
+   "errors": 16,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 170,
+   "max_sigma": 3.89,
+   "error_kinds": {
+    "HTTP 500": 16
+   },
+   "finished_at": 1798896931.582761,
+   "end_location": "2899259559564498",
+   "frames_per_hour": 337,
+   "concurrency": {
+    "final": 1,
+    "max_used": 8,
+    "baseline_latency_s": 31.32,
+    "changes": 15,
+    "pauses": 0,
+    "latency_median_s": 33.14,
+    "latency_p90_s": 57.09,
+    "by_level": {
+     "1": [
+      13,
+      29.96
+     ],
+     "2": [
+      9,
+      48.17
+     ],
+     "4": [
+      7,
+      31.62
+     ],
+     "5": [
+      19,
+      29.63
+     ],
+     "6": [
+      12,
+      47.72
+     ],
+     "8": [
+      70,
+      32.35
+     ]
+    },
+    "in_flight": 3.79,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      5.6,
+      7
+     ],
+     [
+      6.1,
+      6
+     ],
+     [
+      6.8,
+      5
+     ],
+     [
+      7.2,
+      4
+     ],
+     [
+      8.5,
+      5
+     ],
+     [
+      9.8,
+      6
+     ],
+     [
+      10.2,
+      5
+     ],
+     [
+      11.5,
+      6
+     ],
+     [
+      13.5,
+      5
+     ],
+     [
+      14.3,
+      4
+     ],
+     [
+      15.2,
+      3
+     ],
+     [
+      15.6,
+      2
+     ],
+     [
+      17.0,
+      1
+     ],
+     [
+      22.0,
+      2
+     ],
+     [
+      24.8,
+      1
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.08
+  },
+  {
+   "started_at": 1798896942.0452416,
+   "start_location": "487352888275148",
+   "scanned": 891,
+   "finds": 0,
+   "errors": 3,
+   "workers": 3,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 891,
+   "max_sigma": 3.542,
+   "error_kinds": {
+    "HTTP 500": 3
+   },
+   "finished_at": 1798898748.809635,
+   "end_location": "487352888276042",
+   "frames_per_hour": 1775,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 5.33,
+    "changes": 15,
+    "pauses": 0,
+    "latency_median_s": 8.0,
+    "latency_p90_s": 12.98,
+    "by_level": {
+     "1": [
+      9,
+      17.38
+     ],
+     "2": [
+      10,
+      4.95
+     ],
+     "3": [
+      16,
+      14.61
+     ],
+     "4": [
+      17,
+      30.85
+     ],
+     "5": [
+      8,
+      5.8
+     ],
+     "6": [
+      8,
+      4.52
+     ],
+     "7": [
+      68,
+      9.6
+     ],
+     "8": [
+      704,
+      7.81
+     ]
+    },
+    "in_flight": 4.56,
+    "history": [
+     [
+      -0.0,
+      3
+     ],
+     [
+      1.4,
+      4
+     ],
+     [
+      3.7,
+      3
+     ],
+     [
+      4.4,
+      2
+     ],
+     [
+      5.3,
+      1
+     ],
+     [
+      8.3,
+      2
+     ],
+     [
+      8.6,
+      3
+     ],
+     [
+      8.8,
+      4
+     ],
+     [
+      9.1,
+      5
+     ],
+     [
+      9.3,
+      6
+     ],
+     [
+      9.7,
+      7
+     ],
+     [
+      10.0,
+      8
+     ],
+     [
+      22.3,
+      7
+     ],
+     [
+      22.9,
+      8
+     ],
+     [
+      23.9,
+      7
+     ],
+     [
+      25.1,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.08
+  },
+  {
+   "started_at": 1798898759.9115546,
+   "start_location": "237421123397470",
+   "scanned": 1151,
+   "finds": 2,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1151,
+   "max_sigma": 4.327,
+   "finished_at": 1798900567.8782942,
+   "end_location": "237421123398621",
+   "frames_per_hour": 2292,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 5.44,
+    "changes": 18,
+    "pauses": 0,
+    "latency_median_s": 8.73,
+    "latency_p90_s": 13.88,
+    "by_level": {
+     "6": [
+      8,
+      8.18
+     ],
+     "7": [
+      156,
+      8.95
+     ],
+     "8": [
+      889,
+      8.53
+     ]
+    },
+    "in_flight": 5.97,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      6.4,
+      7
+     ],
+     [
+      6.9,
+      6
+     ],
+     [
+      7.1,
+      7
+     ],
+     [
+      7.4,
+      8
+     ],
+     [
+      10.2,
+      7
+     ],
+     [
+      11.6,
+      8
+     ],
+     [
+      14.3,
+      7
+     ],
+     [
+      15.2,
+      8
+     ],
+     [
+      16.3,
+      7
+     ],
+     [
+      16.6,
+      8
+     ],
+     [
+      19.2,
+      7
+     ],
+     [
+      19.5,
+      8
+     ],
+     [
+      22.1,
+      7
+     ],
+     [
+      22.4,
+      8
+     ],
+     [
+      23.0,
+      7
+     ],
+     [
+      23.9,
+      8
+     ],
+     [
+      25.0,
+      7
+     ],
+     [
+      25.4,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.13
+  },
+  {
+   "started_at": 1798900578.3345146,
+   "start_location": "8530291949538680",
+   "scanned": 1164,
+   "finds": 1,
+   "errors": 0,
+   "workers": 8,
+   "max_workers": 8,
+   "max_rate": 40.0,
+   "fp_n": 1164,
+   "max_sigma": 4.147,
+   "finished_at": 1798902390.356359,
+   "end_location": "8530291949539844",
+   "frames_per_hour": 2313,
+   "concurrency": {
+    "final": 8,
+    "max_used": 8,
+    "baseline_latency_s": 5.52,
+    "changes": 16,
+    "pauses": 0,
+    "latency_median_s": 7.94,
+    "latency_p90_s": 12.24,
+    "by_level": {
+     "6": [
+      32,
+      8.31
+     ],
+     "7": [
+      128,
+      10.31
+     ],
+     "8": [
+      911,
+      7.29
+     ]
+    },
+    "in_flight": 5.47,
+    "history": [
+     [
+      -0.0,
+      8
+     ],
+     [
+      2.5,
+      7
+     ],
+     [
+      2.8,
+      8
+     ],
+     [
+      4.3,
+      7
+     ],
+     [
+      5.0,
+      6
+     ],
+     [
+      5.5,
+      7
+     ],
+     [
+      5.8,
+      8
+     ],
+     [
+      7.6,
+      7
+     ],
+     [
+      8.3,
+      6
+     ],
+     [
+      8.7,
+      7
+     ],
+     [
+      9.0,
+      8
+     ],
+     [
+      11.2,
+      7
+     ],
+     [
+      11.4,
+      8
+     ],
+     [
+      13.1,
+      7
+     ],
+     [
+      13.4,
+      8
+     ],
+     [
+      24.9,
+      7
+     ],
+     [
+      26.6,
+      8
+     ]
+    ]
+   },
+   "new_finds": [],
+   "fingerprint_mean": 14.09
+  }
+ ],
+ "best": {
+  "location": "480917045316081",
+  "sigma": 5.34
+ },
+ "updated_at": 1798902390.3566566,
+ "last_run": {
+  "started_at": 1798900578.3345146,
+  "start_location": "8530291949538680",
+  "scanned": 1164,
+  "finds": 1,
+  "errors": 0,
+  "workers": 8,
+  "max_workers": 8,
+  "max_rate": 40.0,
+  "fp_n": 1164,
+  "max_sigma": 4.147,
+  "finished_at": 1798902390.356359,
+  "end_location": "8530291949539844",
+  "frames_per_hour": 2313,
+  "concurrency": {
+   "final": 8,
+   "max_used": 8,
+   "baseline_latency_s": 5.52,
+   "changes": 16,
+   "pauses": 0,
+   "latency_median_s": 7.94,
+   "latency_p90_s": 12.24,
+   "by_level": {
+    "6": [
+     32,
+     8.31
+    ],
+    "7": [
+     128,
+     10.31
+    ],
+    "8": [
+     911,
+     7.29
+    ]
+   },
+   "in_flight": 5.47,
+   "history": [
+    [
+     -0.0,
+     8
+    ],
+    [
+     2.5,
+     7
+    ],
+    [
+     2.8,
+     8
+    ],
+    [
+     4.3,
+     7
+    ],
+    [
+     5.0,
+     6
+    ],
+    [
+     5.5,
+     7
+    ],
+    [
+     5.8,
+     8
+    ],
+    [
+     7.6,
+     7
+    ],
+    [
+     8.3,
+     6
+    ],
+    [
+     8.7,
+     7
+    ],
+    [
+     9.0,
+     8
+    ],
+    [
+     11.2,
+     7
+    ],
+    [
+     11.4,
+     8
+    ],
+    [
+     13.1,
+     7
+    ],
+    [
+     13.4,
+     8
+    ],
+    [
+     24.9,
+     7
+    ],
+    [
+     26.6,
+     8
+    ]
+   ]
+  },
+  "new_finds": [],
+  "fingerprint_mean": 14.09
+ },
+ "finds_total": 1374,
+ "test_hist": {
+  "lo": -5.0,
+  "step": 0.25,
+  "counts": {
+   "shape": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    15239,
+    12432,
+    23930,
+    39367,
+    59020,
+    87008,
+    116237,
+    150650,
+    176666,
+    202688,
+    215664,
+    215490,
+    204444,
+    184404,
+    152331,
+    116459,
+    83912,
+    58742,
+    37993,
+    24282,
+    12258,
+    6285,
+    3535,
+    1744,
+    704,
+    294,
+    94,
+    20,
+    9,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "blob": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    14943,
+    11711,
+    23980,
+    37589,
+    56107,
+    85411,
+    119586,
+    150198,
+    180591,
+    206736,
+    215653,
+    216682,
+    203670,
+    177988,
+    148014,
+    117353,
+    85926,
+    59608,
+    39398,
+    23738,
+    13287,
+    7272,
+    3646,
+    1563,
+    753,
+    340,
+    126,
+    23,
+    13,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lines": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1442,
+    1676,
+    3577,
+    7126,
+    13264,
+    23218,
+    38325,
+    59196,
+    85532,
+    114826,
+    150548,
+    185223,
+    206754,
+    219868,
+    216545,
+    206360,
+    178605,
+    146287,
+    113222,
+    84453,
+    58117,
+    37240,
+    23213,
+    13143,
+    7432,
+    3629,
+    1624,
+    1044,
+    301,
+    80,
+    23,
+    12,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    32,
+    1155,
+    1999,
+    3829,
+    7257,
+    14375,
+    22598,
+    38049,
+    59859,
+    85508,
+    118733,
+    149736,
+    181321,
+    201979,
+    217103,
+    216924,
+    205350,
+    180347,
+    152415,
+    111566,
+    85891,
+    58585,
+    38250,
+    22600,
+    12928,
+    6927,
+    3488,
+    1568,
+    1047,
+    339,
+    100,
+    34,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "palette": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1249,
+    1944,
+    4216,
+    7002,
+    12650,
+    23229,
+    38705,
+    58523,
+    87070,
+    117696,
+    149723,
+    180611,
+    206600,
+    214564,
+    219357,
+    204057,
+    178681,
+    149448,
+    116857,
+    84597,
+    58108,
+    36866,
+    23651,
+    13161,
+    6697,
+    3437,
+    1871,
+    779,
+    357,
+    129,
+    52,
+    16,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tone": [
+    0,
+    2,
+    4,
+    15,
+    57,
+    108,
+    286,
+    739,
+    1913,
+    3642,
+    6968,
+    12931,
+    23808,
+    38485,
+    60474,
+    85749,
+    114357,
+    147582,
+    761002,
+    3226,
+    3153,
+    54838,
+    203911,
+    177869,
+    152329,
+    117071,
+    88085,
+    59255,
+    36975,
+    21680,
+    11915,
+    7302,
+    3548,
+    1439,
+    612,
+    383,
+    118,
+    50,
+    18,
+    5,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "contrast": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1864330,
+    0,
+    0,
+    0,
+    0,
+    105723,
+    84538,
+    60279,
+    37876,
+    23047,
+    12347,
+    7465,
+    3557,
+    1537,
+    689,
+    315,
+    132,
+    48,
+    19,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "angled": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    40,
+    1075,
+    1618,
+    3428,
+    6831,
+    13318,
+    23567,
+    39283,
+    58763,
+    85563,
+    116466,
+    149906,
+    180252,
+    206204,
+    212928,
+    217132,
+    200184,
+    183445,
+    149873,
+    117619,
+    85186,
+    61120,
+    37773,
+    23513,
+    12671,
+    7158,
+    3835,
+    1887,
+    751,
+    336,
+    118,
+    49,
+    9,
+    4,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "repetition": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    490805,
+    10126,
+    181039,
+    200051,
+    216806,
+    217401,
+    205992,
+    180209,
+    149455,
+    116454,
+    86010,
+    58293,
+    38325,
+    24189,
+    13024,
+    7259,
+    3850,
+    1540,
+    710,
+    253,
+    79,
+    24,
+    10,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "symmetry": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    19,
+    183,
+    1099,
+    1716,
+    3768,
+    6804,
+    13207,
+    23295,
+    38339,
+    58638,
+    86135,
+    116797,
+    149120,
+    181296,
+    205263,
+    217367,
+    221386,
+    203234,
+    177499,
+    148472,
+    115635,
+    86376,
+    58183,
+    38308,
+    23122,
+    12945,
+    7299,
+    3611,
+    1528,
+    856,
+    282,
+    77,
+    34,
+    11,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spot": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    14,
+    133,
+    1063,
+    1838,
+    3383,
+    6901,
+    13697,
+    23779,
+    37711,
+    59683,
+    86025,
+    116548,
+    150047,
+    178757,
+    203869,
+    218387,
+    214350,
+    206960,
+    180745,
+    150059,
+    116535,
+    86760,
+    58212,
+    38028,
+    23055,
+    12425,
+    7051,
+    3107,
+    1372,
+    933,
+    351,
+    106,
+    19,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "curves": [
+    15,
+    15,
+    22,
+    45,
+    86,
+    155,
+    339,
+    749,
+    1566,
+    3662,
+    7219,
+    12990,
+    23035,
+    38138,
+    57174,
+    87187,
+    118130,
+    150697,
+    179490,
+    206385,
+    217851,
+    216432,
+    200476,
+    179983,
+    150411,
+    117232,
+    85150,
+    57983,
+    38490,
+    23353,
+    13700,
+    7575,
+    3464,
+    1633,
+    579,
+    340,
+    113,
+    33,
+    6,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "flat": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    920220,
+    0,
+    0,
+    181419,
+    220181,
+    202354,
+    183939,
+    147770,
+    115217,
+    82905,
+    59367,
+    39219,
+    22279,
+    12706,
+    8003,
+    2939,
+    1574,
+    989,
+    524,
+    195,
+    73,
+    25,
+    6,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "colours": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    286339,
+    0,
+    232579,
+    6777,
+    155249,
+    206132,
+    215338,
+    244232,
+    183282,
+    206174,
+    148098,
+    77799,
+    92487,
+    48382,
+    49831,
+    25979,
+    13355,
+    5100,
+    2347,
+    384,
+    1867,
+    1,
+    132,
+    36,
+    5,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spectrum": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1614889,
+    0,
+    0,
+    0,
+    89231,
+    147005,
+    116571,
+    86438,
+    58571,
+    38303,
+    23697,
+    13098,
+    7316,
+    3759,
+    1680,
+    931,
+    283,
+    80,
+    39,
+    11,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "face": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    181,
+    1485,
+    1496,
+    3847,
+    7519,
+    13707,
+    24565,
+    38973,
+    58108,
+    85763,
+    117371,
+    149304,
+    181137,
+    205472,
+    216514,
+    217946,
+    202216,
+    182498,
+    147166,
+    114386,
+    85832,
+    57353,
+    38122,
+    23462,
+    13040,
+    7307,
+    3896,
+    2015,
+    789,
+    284,
+    101,
+    35,
+    9,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    125,
+    1040,
+    1625,
+    3784,
+    6729,
+    13066,
+    23667,
+    38818,
+    59322,
+    86493,
+    117942,
+    148435,
+    181851,
+    205256,
+    217726,
+    217013,
+    204236,
+    176038,
+    150234,
+    116517,
+    84548,
+    58622,
+    38481,
+    23135,
+    12993,
+    7628,
+    3552,
+    1657,
+    843,
+    301,
+    125,
+    63,
+    27,
+    7,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "looks": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2315,
+    1508,
+    2679,
+    5181,
+    12727,
+    20850,
+    36867,
+    52305,
+    75502,
+    111273,
+    133450,
+    174956,
+    190859,
+    217357,
+    211375,
+    186542,
+    178600,
+    148092,
+    119106,
+    85887,
+    51122,
+    37389,
+    23908,
+    13637,
+    5109,
+    5770,
+    1823,
+    812,
+    343,
+    138,
+    50,
+    15,
+    9,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "combined": [
+    0,
+    2,
+    8,
+    18,
+    48,
+    108,
+    353,
+    880,
+    1870,
+    3708,
+    7435,
+    13693,
+    24356,
+    39442,
+    59619,
+    86782,
+    115949,
+    148143,
+    180329,
+    204988,
+    217444,
+    212518,
+    206101,
+    182392,
+    149435,
+    114895,
+    85960,
+    56829,
+    38487,
+    22849,
+    13534,
+    7237,
+    3480,
+    1617,
+    941,
+    304,
+    95,
+    35,
+    15,
+    7,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "detector": "73ce851cddec",
+  "since_log": true
+ },
+ "fingerprint": {
+  "n": 2903978,
+  "sum": 40925568.21000168,
+  "sumsq": 579653302.3957413,
+  "min": {
+   "value": 9.22,
+   "location": "3660202625303057"
+  }
+ },
+ "hist_current": {
+  "detector": "73ce851cddec",
+  "since": null,
+  "edges": [
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   12,
+   16,
+   40
+  ],
+  "counts": [
+   0,
+   0,
+   43,
+   119354,
+   1354139,
+   676683,
+   50661,
+   1020,
+   7,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "log_calibration": "1dac1efa74c8"
+}
